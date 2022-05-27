@@ -56,6 +56,7 @@ If a column is too small, use `/Worksheet Column Set-Width` to adjust it. You ca
 
 Now that you can enter *labels*, you can enter *values* and *formulas*.
 
+> Tip: Can't remember a formula name? Press <kbd>F3</kbd> to select from a list.
 
 
 # Ranges

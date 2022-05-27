@@ -1,0 +1,79 @@
+# Getting Started
+
+This page is a quick start guide for using Lotus 1-2-3 on Linux.
+
+# Basics
+
+The first think you need to know is the 1-2-3 menu is opened with <kbd>/</kbd>. If you change your mind and want to back out of a menu or option, press <kbd>Esc</kbd>.
+
+From the menu you can navigate around with <kbd>←</kbd> and <kbd>→</kbd>, or press the first letter of the option you want.
+
+The 1-2-3 menu is what allows advanced users to work efficiently, you can perform complex operations with just a few keystrokes. For example, you can insert a new column with just <kbd>/</kbd><kbd>w</kbd><kbd>i</kbd><kbd>c</kbd><kbd>Enter</kbd>.
+
+## Getting Help
+
+You can get help at any time by pressing the <kbd>F1</kbd> key. This works in most places, and will give you relevant information.
+
+> Tip: If you're entering a formula and press <kbd>F1</kbd>, you will get a reminder about function parameters! For example, `@AVG`<kbd>F1</kbd> will show you the help for `@AVG`. When you've finished reading, press <kbd>Esc</kbd> to go back to editing your formula.
+
+If you make a mistake, you can Undo your last change with <kbd>Alt</kbd>+<kbd>F5</kbd>.
+
+# Moving around
+
+The current highlighted cell is called the **cell pointer**, you can move it around with <kbd>←</kbd>,<kbd>→</kbd>,<kbd>↑</kbd>,<kbd>↓</kbd>.
+
+If you want to move to the next empty cell, press <kbd>End</kbd> and then the direction. For example <kbd>End</kbd> <kbd>→</kbd>.
+
+You can also move forward one page at a time, hit <kbd>Tab</kbd> to move to the next column horizontally, or <kbd>PgDn</kbd> to move vertically.
+
+To move between open sheets, use <kbd>Ctrl</kbd>+<kbd>PgUp</kbd> and <kbd>Ctrl</kbd>+<kbd>PgDn</kbd>.
+
+> Tip: If you want to add a new sheet use `/Worksheet Insert Sheet`. 
+
+# Labels
+
+You can create or replace a **label** in the current cell just by typing some text and pressing <kbd>Enter</kbd>.
+
+If you want to change the current cell rather than replace it, press <kbd>F2</kbd>.
+
+## Formatting Labels
+
+You can change how labels appear using the `/Range Label` menu, but it's much faster to use label prefixes. For example, if you wanted the word `Heading` to be centered, you would enter `^Heading`.
+
+| Prefix | Meaning
+|--------|--------
+|  `^`   | Centered
+|  `'`   | Left justified
+|  `"`   | Right justified text
+
+> Tip: If you're trying to make a border, use `\-` to fill the whole cell -- It works with any character!
+
+## Columns
+
+If a column is too small, use `/Worksheet Column Set-Width` to adjust it. You can enter a width, or use <kbd>→</kbd> and <kbd>←</kbd> to adjust it interactively.
+
+# Formulas
+
+Now that you can enter *labels*, you can enter *values* and *formulas*.
+
+
+
+# Ranges
+
+Many operations in 1-2-3 operate on a group of cells, such as calculating the sums or averages. This group is called a **range**.
+
+To enter a range interactively, start typing the formula you want to use, for example `@SUM(`. Now use the <kbd>←</kbd>,<kbd>→</kbd>,<kbd>↑</kbd>,<kbd>↓</kbd> keys to move to the top left corner of the range. To tell 1-2-3 that you're selecting a range and not a single cell, press <kbd>.</kbd>.
+
+Now move to the lower right corner of the range, and press <kbd>Enter</kbd>. 1-2-3 will update the formula entry automatically for you.
+
+
+
+
+# Formatting
+# Graphs
+# Windows
+# Files
+# Macros
+# Scripting
+
+[^1]: Traditionally, Lotus uses <kbd>Alt</kbd>+<kbd>F4</kbd> for Undo, but that can be hard to enter on modern systems.

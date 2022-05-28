@@ -34,9 +34,11 @@ To move between open sheets, use <kbd>Ctrl</kbd>+<kbd>PgUp</kbd> and <kbd>Ctrl</
 
 # Labels
 
-You can create or replace a **label** in the current cell just by typing some text and pressing <kbd>Enter</kbd>.
+A *label* is any text not being used in calculations, like notes and headings.
 
-If you want to change the current cell rather than replace it, press <kbd>F2</kbd>.
+You can create or replace a label in the current cell just by typing some text and pressing <kbd>Enter</kbd>.
+
+If you want to *change* the current cell rather than replace it, press <kbd>F2</kbd>.
 
 ## Formatting Labels
 
@@ -56,14 +58,14 @@ If a column is too small, use `/Worksheet Column Set-Width` to adjust it. You ca
 
 # Formulas
 
-Now that you can enter *labels*, you can enter *values* and *formulas*.
+Now that you can enter *labels*, lets learn about *values* and *formulas*.
 
 > Tip: Can't remember a formula name? Press <kbd>F3</kbd> to select from a list.
 
 
 # Ranges
 
-Many operations in 1-2-3 operate on a group of cells, such as calculating the sums or averages. This group is called a **range**.
+Many operations in 1-2-3 operate on a group of cells, such as calculating the sum or average. This group is called a *range*.
 
 ![range](https://user-images.githubusercontent.com/123814/170801841-7c09e464-8b5a-4921-9350-f0ad6cc76db1.gif)
 

@@ -73,9 +73,7 @@ Many operations in 1-2-3 operate on a group of cells, such as calculating the su
 
 To enter a range interactively, start typing the formula you want to use, for example `@SUM(`. Now use the <kbd>←</kbd>,<kbd>→</kbd>,<kbd>↑</kbd>,<kbd>↓</kbd> keys to move to the top left corner of the range. To tell 1-2-3 that you're selecting a range and not a single cell, press <kbd>.</kbd>.
 
-Now move to the lower right corner of the range, and press <kbd>Enter</kbd>. 1-2-3 will update the formula entry automatically for you.
-
-
+Now move to the lower right corner of the range, and press <kbd>Enter</kbd> or <kbd>)</kbd>. 1-2-3 will update the formula entry automatically for you. You can also just enter the cell addresses if you know them!
 
 # Formatting
 # Graphs

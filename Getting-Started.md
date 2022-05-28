@@ -16,7 +16,7 @@ From the menu you can navigate around with <kbd>←</kbd> and <kbd>→</kbd>, or
 
 You can get help at any time by pressing the <kbd>F1</kbd> key. This works in most places, and will give you relevant information.
 
-> Tip: If you're entering a formula and press <kbd>F1</kbd>, you will get a reminder about function parameters! For example, `@AVG`<kbd>F1</kbd> will show you the help for `@AVG`. When you've finished reading, press <kbd>Esc</kbd> to go back to editing your formula.
+> Tip: If you're entering a formula and press <kbd>F1</kbd>, you will get a reminder about function parameters!
 
 If you make a mistake, you can Undo your last change with <kbd>Alt</kbd>+<kbd>F5</kbd>.
 

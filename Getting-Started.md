@@ -10,7 +10,7 @@ If you ever change your mind or choose the wrong menu option, just press <kbd>Es
 
 From the menu you can navigate around with <kbd>←</kbd> and <kbd>→</kbd>, or just press the first letter of the option you want.
 
-The 1-2-3 menu is what allows advanced users to work so efficiently, you can perform complex operations with just a few keystrokes! For example, you can insert a new column with just <kbd>/</kbd><kbd>w</kbd><kbd>i</kbd><kbd>c</kbd><kbd>Enter</kbd>.
+> Tip: The 1-2-3 menu is what allows advanced users to work so efficiently. You can perform complex operations with just a few keystrokes! For example, you can insert a new column with just <kbd>/</kbd><kbd>w</kbd><kbd>i</kbd><kbd>c</kbd><kbd>Enter</kbd>.
 
 ## Getting Help
 
@@ -77,6 +77,10 @@ Now move to the lower right corner of the range, and press <kbd>Enter</kbd> or <
 
 # Formatting
 # Graphs
+
+![123-sinewave](https://user-images.githubusercontent.com/123814/170833812-a10ef269-98b0-4b94-a7da-97d31f81590e.gif)
+
+
 # Windows
 # Files
 # Macros

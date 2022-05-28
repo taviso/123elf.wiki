@@ -4,7 +4,7 @@ This page is a quick start guide for using Lotus 1-2-3 on Linux.
 
 # Basics
 
-The first think you need to know is the 1-2-3 menu is opened with <kbd>/</kbd>. If you change your mind and want to back out of a menu or option, press <kbd>Esc</kbd>.
+The first thing you need to know is the 1-2-3 menu is opened with <kbd>/</kbd>. If you change your mind and want to back out of a menu or option, press <kbd>Esc</kbd>.
 
 From the menu you can navigate around with <kbd>←</kbd> and <kbd>→</kbd>, or press the first letter of the option you want.
 

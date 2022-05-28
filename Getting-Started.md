@@ -63,10 +63,11 @@ Now that you can enter *labels*, you can enter *values* and *formulas*.
 
 Many operations in 1-2-3 operate on a group of cells, such as calculating the sums or averages. This group is called a **range**.
 
+![range](https://user-images.githubusercontent.com/123814/170801841-7c09e464-8b5a-4921-9350-f0ad6cc76db1.gif)
+
 To enter a range interactively, start typing the formula you want to use, for example `@SUM(`. Now use the <kbd>←</kbd>,<kbd>→</kbd>,<kbd>↑</kbd>,<kbd>↓</kbd> keys to move to the top left corner of the range. To tell 1-2-3 that you're selecting a range and not a single cell, press <kbd>.</kbd>.
 
 Now move to the lower right corner of the range, and press <kbd>Enter</kbd>. 1-2-3 will update the formula entry automatically for you.
-
 
 
 

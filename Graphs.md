@@ -2,8 +2,8 @@ The original Lotus 1-2-3 for UNIX required an [EGA](https://en.wikipedia.org/wik
 
 The solution we use is replacing the graphics routines with a library called ttydraw, based on [libcaca](http://caca.zoy.org/wiki/libcaca). This is surprisingly effective, and draws graphs using ASCII art.
 
+![123-sinewave](https://user-images.githubusercontent.com/123814/170833723-b51bda4f-91b0-4ea9-aeb3-903777f2c69e.gif)
 
-![graphs](https://user-images.githubusercontent.com/123814/170833602-4924bde6-defc-4fb8-b7a4-0cb1e7052e43.gif)
 
 # Using Graphs
 

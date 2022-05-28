@@ -1,5 +1,6 @@
-These are the default key bindings used by Lotus 1-2-3 in Xterm and Xterm-compatible terminals.
+# XTerm
 
+These are the default key bindings used by Lotus 1-2-3 in Xterm and Xterm-compatible terminals.
 
 | 1-2-3 Function | 1-2-3 Key     | Key Name           | Key Output
 |----------------|---------------|--------------------|-------------
@@ -89,3 +90,10 @@ These are the default key bindings used by Lotus 1-2-3 in Xterm and Xterm-compat
 | {MAC-W}        | Alt-w         | Alt-w              | `\Ew`
 | {MAC-W}        | Alt-w         | Alt-W              | `\EW`
 | {MAC-X}        | Alt-x         | Alt-x              | `\Ex`
+
+# Troubleshooting
+
+If you're using 1-2-3 over a very slow connection, you might need to adjust how long 1-2-3 waits to make sure it received the whole input.
+
+To do this, set the `$LOTUS_ESCAPE_TIMEOUT` environment variable to the number of *deciseconds* to wait for more input. The default is `1` decisecond, a setting of `10` would wait a whole second.
+

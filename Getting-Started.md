@@ -56,6 +56,8 @@ You can change how labels appear using the `/Range Label` menu, but it's much fa
 
 If a column is too small, use `/Worksheet Column Set-Width` to adjust it. You can enter a width, or use <kbd>→</kbd> and <kbd>←</kbd> to adjust it interactively.
 
+> Tip: If a cell is too narrow to display the result of a calculation, Lotus will display it as `*****`. This is to make sure you don't see a truncated number and think it is the real result!
+
 # Formulas
 
 Now that you can enter *labels*, lets learn about *values* and *formulas*.

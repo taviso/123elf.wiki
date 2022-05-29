@@ -40,6 +40,8 @@ You can create or replace a label in the current cell just by typing some text a
 
 If you want to *change* the current cell rather than replace it, press <kbd>F2</kbd>.
 
+> Tip: Most editing commands (like <kbd>←</kbd> and <kbd>→</kbd>) don't work while entering a label to make rapid data entry possible. If you do need to enable them, just press <kbd>F2</kbd>.
+
 ## Formatting Labels
 
 You can change how labels appear using the `/Range Label` menu, but it's much faster to use label prefixes. For example, if you wanted the word `Heading` to be centered, you would enter `^Heading`.

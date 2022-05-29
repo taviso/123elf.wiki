@@ -18,7 +18,7 @@ You can get help at any time by pressing the <kbd>F1</kbd> key. This works in mo
 
 > Tip: If you're entering a formula and press <kbd>F1</kbd>, you will get a reminder about function parameters!
 
-If you make a mistake, you can Undo your last change with <kbd>Alt</kbd>+<kbd>F5</kbd>.
+If you make a mistake, you can Undo your last change with <kbd>Ctrl</kbd>+<kbd>F4</kbd>.
 
 # Moving around
 

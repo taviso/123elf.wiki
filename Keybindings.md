@@ -41,6 +41,7 @@ These are the default key bindings used by Lotus 1-2-3 in Xterm and Xterm-compat
 | {RUN}          | Alt-F3        | Alt-F3             | `\E[1;3R`
 | {UNDO}         | Alt-F4        | Alt-F4             | `\E[1;3S`
 | {UNDO}         | Alt-F4        | Alt-F5             | `\E[15;3~`
+| {UNDO}         | Alt-F4        | Ctrl-F4            | `\E[[1;5S`
 | {ZOOM}         | Alt-F6        | Alt-F6             | `\E[17;3~`
 | {REFRESH}      | Undefined     | Ctrl-L             | `^L`
 | {BELL}         | Undefined     |                    |

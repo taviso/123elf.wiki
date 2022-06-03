@@ -98,3 +98,26 @@ If you're using 1-2-3 over a very slow connection, you might need to adjust how 
 
 To do this, set the `$LOTUS_ESCAPE_TIMEOUT` environment variable to the number of *deciseconds* to wait for more input. The default is `1` decisecond, a setting of `10` would wait a whole second.
 
+# Keymaps
+
+1-2-3 uses keymap files to map the keys you press to functions, these need to be regenerated for different terminals or if you want to rebind your keys.
+
+To generate a keymap for a new terminal, try this:
+
+```
+$ mkdir -p share/lotus/keymaps/${TERM:0:1}
+$ ./keymap/keymap > share/lotus/keymaps/${TERM:0:1}/${TERM}
+```
+
+> Note: You can also specify a terminal name as a parameter.
+
+## Troubleshooting
+
+If you get warnings about missing keys, it might not be possible for some key bindings to be automatically assigned. At the moment, you have to fix this issue manually.
+
+1. First, figure out what key you want to use as a replacement. For example, if you don't have a <kbd>PgUp</kbd> key, perhaps you can use <kbd>Alt</kbd>+<Kbd>Up</kbd> instead.
+2. Figure out what `terminfo(5)` capability refers to that key, it might tell you in the manpage. If not, you might have to figure it out from the output of `infocmp -x`. For example, <kbd>Home</kbd> is called `khome`.
+3. Modify the `keydefs` array at the top of `keymap.c`. Find the entry for your missing key, and replace the missing capability name with the new one.
+4. Recompile.
+
+

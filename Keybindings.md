@@ -92,7 +92,7 @@ These are the default key bindings used by Lotus 1-2-3 in Xterm and Xterm-compat
 | {MAC-W}        | Alt-w         | Alt-W              | `\EW`
 | {MAC-X}        | Alt-x         | Alt-x              | `\Ex`
 
-# Troubleshooting
+## Troubleshooting
 
 If you're using 1-2-3 over a very slow connection, you might need to adjust how long 1-2-3 waits to make sure it received the whole input.
 

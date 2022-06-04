@@ -68,7 +68,7 @@ You can adjust the width of multiple columns simultaneously with `/Worksheet Col
 
 # Formulas
 
-A value usually begins with `+`, `-` or `@` and is used in calculations. It can contain numbers, formulas or cell references.  The primary difference between 1-2-3 formulas and any other spreadsheet you may have used is that formulas begin with `@`.
+A value usually begins with numbers, `+`, `-` or `@` and is used in calculations. It can also contain formulas or cell references.  The primary difference between 1-2-3 formulas and any other spreadsheet you may have used is that formulas begin with `@`.
 
 Here is a table of the most common functions, press <kbd>F1</kbd> and select `@Function Index` for a complete list.
 

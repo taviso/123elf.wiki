@@ -70,7 +70,8 @@ Now that you can enter *labels*, lets learn about *values* and *formulas*.
 
 Many operations in 1-2-3 operate on a group of cells, such as calculating the sum or average. This group is called a *range*.
 
-![range](https://user-images.githubusercontent.com/123814/171978452-1e671ae4-8ec1-407f-a519-c12dfcc5df91.gif)
+![range](https://user-images.githubusercontent.com/123814/171979220-7c20db2a-f059-4836-9bd4-bb7d34624c5c.gif)
+
 
 To enter a range interactively, start typing the formula you want to use, for example `@SUM(`. Now use the <kbd>←</kbd>,<kbd>→</kbd>,<kbd>↑</kbd>,<kbd>↓</kbd> keys to move to the top left corner of the range. To tell 1-2-3 that you're selecting a range and not a single cell, press <kbd>.</kbd>.
 
@@ -100,7 +101,7 @@ The first step is to perform the operation you want to automate.
 
 In this case, I want to copy some values, so I will do <kbd>/</kbd> <kbd>C</kbd> to select `Copy`, <kbd>End</kbd> <kbd>↓</kbd> <kbd>Enter</kbd> to select all cells to the next empty cell, then <kbd>→</kbd> <kbd>Enter</kbd> to copy them to the next column.
 
-![copycol](https://user-images.githubusercontent.com/123814/171977635-cda8f342-8168-4d19-9d14-7a860aaf14e9.gif)
+![copycol](https://user-images.githubusercontent.com/123814/171979372-4028fbab-9626-4f00-b1d8-f524a95cc333.gif)
 
 ## Recording a macro
 
@@ -112,7 +113,7 @@ Move the cursor to the first keystrokes you wanted to save, in our case <kbd>/</
 
 Now move to the last keysroke we want to save, the `~` after the `{R}`, and press <kbd>Enter</kbd>. Lotus will prompt you to save your keystrokes some where. You can choose some empty space in your sheet for now.
 
-![savekeystokes](https://user-images.githubusercontent.com/123814/171977723-168a66e1-7344-4395-ab54-b086a5fef61e.gif)
+![savekeystokes](https://user-images.githubusercontent.com/123814/171979433-4a4d0986-93f8-4fb2-91ce-f087cc6ebaa3.gif)
 
 > Tip: I like to keep my macros in a separate sheet to keep my worksheets neat.
 
@@ -126,8 +127,7 @@ Select all the cells in your macro, and then press <kbd>Enter</kbd>.
 
 Now move the cell pointer to the top of a column you want to copy, and press <kbd>Alt</kbd>+<kbd>F3</kbd>. Choose `DUPLICATE` from the menu, and the column should be duplicated!
 
-![duplicate](https://user-images.githubusercontent.com/123814/171977789-72f571bc-b375-4236-940b-6a3e0025f856.gif)
-
+![duplicate](https://user-images.githubusercontent.com/123814/171979447-e79a18b9-3ad3-4bcc-ae73-e97bbba08e8d.gif)
 
 ## Macro Keys
 

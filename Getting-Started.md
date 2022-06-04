@@ -26,7 +26,10 @@ The current highlighted cell is called the **cell pointer**, you can move it aro
 
 If you want to move to the next empty cell, press <kbd>End</kbd> and then the direction. For example <kbd>End</kbd> <kbd>→</kbd>.
 
-To move between open sheets, use <kbd>Ctrl</kbd>+<kbd>PgUp</kbd> and <kbd>Ctrl</kbd>+<kbd>PgDn</kbd>.
+To move between open sheets, use <kbd>Ctrl</kbd>+<kbd>PgUp</kbd> and <kbd>Ctrl</kbd>+<kbd>PgDn</kbd>. Your current sheet is displayed in the top left, highlighted in the screenshot below.
+
+![worksheet](https://user-images.githubusercontent.com/123814/172009031-f37491d0-52cf-48c7-964e-0aaa9aead99b.png)
+
 
 > Tip: If you want to add a new sheet use `/Worksheet Insert Sheet`. 
 
@@ -58,6 +61,11 @@ If a column is too small, use `/Worksheet Column Set-Width` to adjust it. You ca
 
 > Tip: If a cell is too narrow to display the result of a calculation, Lotus will display it as `*****`. This is to make sure you don't see a truncated number and think it is the real result!
 
+You can adjust the width of multiple columns simultaneously with `/Worksheet Column Column-Range Swt-Width`.
+
+![columns](https://user-images.githubusercontent.com/123814/172007974-87ef85bd-70b3-4061-ad11-29881f4c9b2a.gif)
+
+
 # Formulas
 
 Now that you can enter *labels*, lets learn about *values* and *formulas*.
@@ -87,19 +95,21 @@ Now move to the lower right corner of the range, and press <kbd>Enter</kbd> or <
 # Files
 # Macros
 
-A powerful feature of Lotus 1-2-3 is keystroke macros, an easy way to automate repetitive tasks.
+Lotus 1-2-3 supports keystroke macros, an easy way to automate repetitive tasks. As you navigate around worksheets and menus by pressing keys, you can save these keystrokes and play them back later.
 
-As you navigate around worksheets and menus by pressing keys, you can save these keystrokes and play them back later.
-
-Let's try a simple example.
+Let's try a simple example, imagine that we want to duplicate a column of values.
 
 ## Macro Example
 
-Imagine that we want to duplicate a column of values.
+The first step in creating a macro is to perform the operation you want to automate.
 
-The first step is to perform the operation you want to automate.
+In this case, I want to copy some values, so I will enter the following keys:
 
-In this case, I want to copy some values, so I will do <kbd>/</kbd> <kbd>C</kbd> to select `Copy`, <kbd>End</kbd> <kbd>↓</kbd> <kbd>Enter</kbd> to select all cells to the next empty cell, then <kbd>→</kbd> <kbd>Enter</kbd> to copy them to the next column.
+1. <kbd>/</kbd> <kbd>C</kbd> to select `Copy` from the menu.
+2. <kbd>End</kbd> <kbd>↓</kbd> <kbd>Enter</kbd> to select all cells to the next empty cell.
+3. <kbd>→</kbd> <kbd>Enter</kbd> to copy them to the next column.
+
+Here is how this should look.
 
 ![copycol](https://user-images.githubusercontent.com/123814/171979372-4028fbab-9626-4f00-b1d8-f524a95cc333.gif)
 
@@ -111,7 +121,7 @@ Lotus remembers the last few keystrokes you entered, and can recall them for you
 
 Move the cursor to the first keystrokes you wanted to save, in our case <kbd>/</kbd> <kbd>C</kbd>, and press <kbd>Tab</kbd>.
 
-Now move to the last keysroke we want to save, the `~` after the `{R}`, and press <kbd>Enter</kbd>. Lotus will prompt you to save your keystrokes some where. You can choose some empty space in your sheet for now.
+Now move to the last keystroke we want to save, the `~` after the `{R}`, and press <kbd>Enter</kbd>. Lotus will prompt you to save your keystrokes some where. You can choose some empty space in your sheet for now.
 
 ![savekeystokes](https://user-images.githubusercontent.com/123814/171979433-4a4d0986-93f8-4fb2-91ce-f087cc6ebaa3.gif)
 

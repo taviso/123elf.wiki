@@ -2,6 +2,9 @@
 
 There are several options that can be changed within 1-23 in the `/Worksheet Global Default` menu. Remember to save your changes with `Update` to make them permanent, otherwise they will be discarded when you exit.
 
+![defaults](https://user-images.githubusercontent.com/123814/172011525-67ee580c-be9d-4d40-8406-28d8f6a4d62b.png)
+
+
 # Setup
 
 There are several runtime options available to set in `~/.l123set`, you can use the file `share/lotus/etc/l123set.cf` as a template file.

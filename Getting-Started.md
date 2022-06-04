@@ -64,6 +64,7 @@ If a column is too small, use `/Worksheet Column Set-Width` to adjust it. You ca
 
 Now that you can enter *labels*, lets learn about *values* and *formulas*.
 
+
 > Tip: Can't remember a formula name? Press <kbd>F3</kbd> to select from a list.
 
 
@@ -86,6 +87,59 @@ Now move to the lower right corner of the range, and press <kbd>Enter</kbd> or <
 # Windows
 # Files
 # Macros
+
+A powerful feature of Lotus 1-2-3 is keystroke macros, an easy way to automate repetitive tasks.
+
+As you navigate around worksheets and menus by pressing keys, you can save these keystrokes and play them back later.
+
+Let's try a simple example.
+
+## Macro Example
+
+Imagine that we want to duplicate a column of values.
+
+The first step is to perform the operation you want to automate.
+
+In this case, I want to copy some values, so I will do <kbd>/</kbd> <kbd>C</kbd> to select `Copy`, <kbd>End</kbd> <kbd>↓</kbd> <kbd>Enter</kbd> to select all cells to the next empty cell, then <kbd>→</kbd> <kbd>Enter</kbd> to copy them to the next column.
+
+## Recording a macro
+
+Lotus remembers the last few keystrokes you entered, and can recall them for you. Press <kbd>Alt</kbd>+<kbd>F2</kbd> and Select `Copy` and Lotus will display the keystrokes it just saw.
+
+> Tip: In Lotus macros `~` means <kbd>Enter</kbd>, and the cursor keys are `{U}`, `{D}`, `{L}` and `{R}` for Up, Down, Left and Right.
+
+Move the cursor to the first keystrokes you wanted to save, in our case <kbd>/</kbd> <kbd>C</kbd>, and press <kbd>Tab</kbd>.
+
+Now move to the last keysroke we want to save, the `~` after the `{R}`, and press <kbd>Enter</kbd>. Lotus will prompt you to save your keystrokes some where. You can choose some empty space in your sheet for now.
+
+> Tip: I like to keep my macros in a separate sheet to keep my worksheets neat.
+
+## Playing a macro
+
+Now that you've saved your keystrokes, we need to play them back.
+
+Lotus uses named ranges to save macros, so choose <kbd>/</kbd>`/Range Name Create` and give your macro a name, perhaps DUPLICATE.
+
+Select all the cells in your macro, and then press <kbd>Enter</kbd>.
+
+Now move the cell pointer to the top of a column you want to copy, and press <kbd>Alt</kbd>+<kbd>F3</kbd>. Choose DUPLICATE from the menu, and the column should be duplicated!
+
+## Macro Keys
+
+Using the Run menu works for macros you don't use very often, but if you use them all the time you will want to use macro keys.
+
+If you name your macro the special name, `\A`, the macro will be automatically run when you hit <kbd>Alt</kbd>+<kbd>A</kbd>.
+
+This works for any letter, you can bind up to 26 macros to keys, <kbd>Alt</kbd>+<kbd>A</kbd> - <kbd>Alt</kbd>+<kbd>Z</kbd>.
+
+## Autoexec macros 
+
+There is one more special macro name. If you name your macro `\0`, it is considered the *AutoExec* macro.
+
+The AutoExec macro is automatically executed when you open your worksheet, it can perform tasks like update stock prices, for example.
+
+> Tip: AutoExec can be enabled or disabled from the `/Worksheet Global Default Autoexec` menu.
+
 # Scripting
 
 [^1]: Traditionally, Lotus uses <kbd>Alt</kbd>+<kbd>F4</kbd> for Undo, but that can be hard to enter on modern systems.

@@ -68,8 +68,6 @@ You can adjust the width of multiple columns simultaneously with `/Worksheet Col
 
 # Formulas
 
-Now that you can enter *labels*, lets learn about *values* and *formulas*.
-
 A value usually begins with `+`, `-` or `@` and is used in calculations. It can contain numbers, formulas or cell references.  The primary difference between 1-2-3 formulas and any other spreadsheet you may have used is that formulas begin with `@`.
 
 Here is a table of the most common formulas, press <kbd>F1</kbd> and select `@Function Index` for a complete list.

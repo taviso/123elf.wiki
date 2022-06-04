@@ -109,9 +109,12 @@ Now move to the lower right corner of the range, and press <kbd>Enter</kbd> or <
 
 ![123-sinewave](https://user-images.githubusercontent.com/123814/170833812-a10ef269-98b0-4b94-a7da-97d31f81590e.gif)
 
-
-# Windows
 # Files
+
+You can open and save files from `/File` menu, `Retrieve` will open an existing file.
+
+> Tip: The default save location is configurable, you can change it with `/Worksheet Global Default Dir`.
+
 # Macros
 
 Lotus 1-2-3 supports keystroke macros, an easy way to automate repetitive tasks. As you navigate around worksheets and menus by pressing keys, you can save these keystrokes and play them back later.
@@ -174,6 +177,8 @@ The AutoExec macro is automatically executed when you open your worksheet, it ca
 
 > Tip: AutoExec can be enabled or disabled from the `/Worksheet Global Default Autoexec` menu.
 
-# Scripting
+## Scripting
+
+Lotus macros can be extended beyond keystroke macros with logic, file I/O, menus, and more. These features are beyond the scope of this introduction, but the full documentation is available [here](https://archive.org/details/lotus-1-2-3-release-3.1-reference/Lotus%201-2-3%20Release%203.1%20-%20Reference/).
 
 [^1]: Traditionally, Lotus uses <kbd>Alt</kbd>+<kbd>F4</kbd> for Undo, but that can be hard to enter on modern systems.

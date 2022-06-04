@@ -61,7 +61,7 @@ If a column is too small, use `/Worksheet Column Set-Width` to adjust it. You ca
 
 > Tip: If a cell is too narrow to display the result of a calculation, Lotus will display it as `*****`. This is to make sure you don't see a truncated number and think it is the real result!
 
-You can adjust the width of multiple columns simultaneously with `/Worksheet Column Column-Range Swt-Width`.
+You can adjust the width of multiple columns simultaneously with `/Worksheet Column Column-Range Set-Width`.
 
 ![columns](https://user-images.githubusercontent.com/123814/172007974-87ef85bd-70b3-4061-ad11-29881f4c9b2a.gif)
 
@@ -70,9 +70,31 @@ You can adjust the width of multiple columns simultaneously with `/Worksheet Col
 
 Now that you can enter *labels*, lets learn about *values* and *formulas*.
 
+A value usually begins with `+`, `-` or `@` and is used in calculations. It can contain numbers, formulas or cell references.  The primary difference between 1-2-3 formulas and any other spreadsheet you may have used is that formulas begin with `@`.
+
+Here is a table of the most common formulas, press <kbd>F1</kbd> and select `@Function Index` for a complete list.
+
+| Name       | Description
+| ---------- | -----------------------------------
+| `@SUM`     | Adds the values in list.
+| `@AVG`     | Averages the values in list.
+| `@COUNT`   | Counts the number of nonblank cells in list of ranges.
+| `@FIND`    | Calculates the position of the first occurrence search-string in string.
+| `@HLOOKUP` | Finds the contents of the cell in a specified lookup table.
 
 > Tip: Can't remember a formula name? Press <kbd>F3</kbd> to select from a list.
 
+## Formatting
+
+There are many options for choosing how numbers are displayed (Currency, Scientific, Percentages, etc) and the level of precision you want. Select the format from the `/Range Format` menu.
+
+### Dates
+
+The best way to enter dates in 1-2-3 is to use the `@DATE` function, the syntax is `@DATE(Year, Month, Day)`. This will produce a *date number*, and you choose a formatting option in `/Range Format Date`.
+
+![dates](https://user-images.githubusercontent.com/123814/172013513-6bf261ee-7135-45d7-bd01-e2e2fd36c17f.gif)
+
+> Tip: Want to create a heading for each month automatically? Use `/Data Fill`
 
 # Ranges
 
@@ -85,7 +107,6 @@ To enter a range interactively, start typing the formula you want to use, for ex
 
 Now move to the lower right corner of the range, and press <kbd>Enter</kbd> or <kbd>)</kbd>. 1-2-3 will update the formula entry automatically for you. You can also just enter the cell addresses if you know them!
 
-# Formatting
 # Graphs
 
 ![123-sinewave](https://user-images.githubusercontent.com/123814/170833812-a10ef269-98b0-4b94-a7da-97d31f81590e.gif)

@@ -118,21 +118,21 @@ Now move to the last keysroke we want to save, the `~` after the `{R}`, and pres
 
 Now that you've saved your keystrokes, we need to play them back.
 
-Lotus uses named ranges to save macros, so choose <kbd>/</kbd>`/Range Name Create` and give your macro a name, perhaps DUPLICATE.
+Lotus uses named ranges to save macros, so choose `/Range Name Create` and give your macro a name, perhaps `DUPLICATE`.
 
 Select all the cells in your macro, and then press <kbd>Enter</kbd>.
 
-Now move the cell pointer to the top of a column you want to copy, and press <kbd>Alt</kbd>+<kbd>F3</kbd>. Choose DUPLICATE from the menu, and the column should be duplicated!
+Now move the cell pointer to the top of a column you want to copy, and press <kbd>Alt</kbd>+<kbd>F3</kbd>. Choose `DUPLICATE` from the menu, and the column should be duplicated!
 
 ## Macro Keys
 
 Using the Run menu works for macros you don't use very often, but if you use them all the time you will want to use macro keys.
 
-If you name your macro the special name, `\A`, the macro will be automatically run when you hit <kbd>Alt</kbd>+<kbd>A</kbd>.
+If you name your macro the special name, `\A`, the macro will be automatically run when you press <kbd>Alt</kbd>+<kbd>A</kbd>.
 
 This works for any letter, you can bind up to 26 macros to keys, <kbd>Alt</kbd>+<kbd>A</kbd> - <kbd>Alt</kbd>+<kbd>Z</kbd>.
 
-## Autoexec macros 
+### Autoexec macros 
 
 There is one more special macro name. If you name your macro `\0`, it is considered the *AutoExec* macro.
 

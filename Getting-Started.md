@@ -110,9 +110,10 @@ Now move to the lower right corner of the range, and press <kbd>Enter</kbd> or <
 
 # Graphs
 
-The original Lotus 1-2-3 for UNIX required an [EGA](https://en.wikipedia.org/wiki/Enhanced_Graphics_Adapter) or [Hercules](https://en.wikipedia.org/wiki/Hercules_Graphics_Card) card to draw graphs. That isn't going to work today.
+The original Lotus 1-2-3 for UNIX required an [EGA](https://en.wikipedia.org/wiki/Enhanced_Graphics_Adapter) or [Hercules](https://en.wikipedia.org/wiki/Hercules_Graphics_Card) card to draw graphs, so we replaced it with a brand new implementation
+called `ttydraw`.
 
-The solution we use is replacing the graphics routines with a library called `ttydraw`, based on [libcaca](http://caca.zoy.org/wiki/libcaca). This is surprisingly effective, and draws graphs using ASCII art.
+This is surprisingly effective, and draws graphs using ASCII art.
 
 See [Graphs](https://github.com/taviso/123elf/wiki/Graphs) for more information.
 

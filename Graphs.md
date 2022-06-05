@@ -8,3 +8,9 @@ The solution we use is replacing the graphics routines with a library called tty
 # Using Graphs
 
 The standard shortcut to view a graph is <kbd>F10</kbd>. If you don't configure any options, Lotus will try to guess what you want. If you want to change options, such as labels, colors, ranges then use the `/Graph` menu.
+
+# Hatching
+# Colors
+# Graph Types
+# Ranges
+# Legends

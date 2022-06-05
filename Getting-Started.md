@@ -65,7 +65,7 @@ You can adjust the width of multiple columns simultaneously with `/Worksheet Col
 
 ![columns](https://user-images.githubusercontent.com/123814/172007974-87ef85bd-70b3-4061-ad11-29881f4c9b2a.gif)
 
-# Column Freezing
+### Column Freezing
 
 If you want to lock a row or column in place while moving around, use the `/Worksheet Titles` menu. This is often called *freezing*.
 

@@ -133,7 +133,7 @@ You can also see a list of open files with `/File List Active`.
 
 > Tip: If you have many sheets and want to jump to the next file immediately, hit <kbd>Ctrl</kbd>+<kbd>End</kbd>.
 
-If you want to reference a range from another open file in a formula, use the syntax `<<>>` syntax, for example `@SUM(<<filename.wk3>>A:A1..B:2)`.
+If you want to reference a range from another open file in a formula, use the syntax `<<>>`, for example `@SUM(<<filename.wk3>>A:A1..B:2)`.
 
 ## Windows
 

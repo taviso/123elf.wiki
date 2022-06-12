@@ -1,4 +1,3 @@
-# Getting Started
 
 This page is a quick start guide for using Lotus 1-2-3 on Linux.
 

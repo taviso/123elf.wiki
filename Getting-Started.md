@@ -137,11 +137,15 @@ If you want to reference a range from another open file in a formula, use the sy
 
 ## Windows
 
-You can split the screen between multiple sheets or files.
+You can split the screen between multiple sheets or files, either Horizontally or Vertically.
 
 ### Perspective Mode
 
 Perspective mode is neat way to work with several sheets simultaneously.
+
+![perspectivesa](https://user-images.githubusercontent.com/123814/173251674-cb29357d-8686-4dde-83bc-17c441957512.png)
+
+If you have multiple sheets or files open, try `/Worksheet Window Perspective` to enable it, and use <kbd>Ctrl</kbd>+<kbd>PgUp</kbd> and <kbd>Ctrl</kbd>+<kbd>PgDn</kbd> to move between them.
 
 # Macros
 

@@ -43,3 +43,34 @@ It could be stored like this:
 This way you navigate the tree to figure out what the user just pressed. There is a basic working implementation in the keymap directory that queries `terminfo` what each sequence is. You can try running it to generate a keymap for your `$TERM`, but you might find there are missing keys.
 
 This is relatively easy to fix, but is not currently automated.
+
+# Testing
+
+There is a script in the `test` subdirectory that tries to use macros to verify various features are working correctly.
+
+```
+$ ./runtests.sh 
+usage: runtests.sh [gold|test|help|calc|menu|file]
+    test    - verify that outputs still match golden outputs
+    calc    - verify the result of some calculations
+    menu    - verify various menu options are working
+    file    - check that file management works
+    gold    - generate golden outputs
+    help    - print this message
+
+Your terminal may flicker as the test macros play.
+$ ./runtests.sh file
+Testing /File Save...ok
+Testing /File Retrieve...ok
+Testing /File Combine...ok
+Testing /File Xtract...ok
+Testing /File Open...ok
+Testing /File Admin...ok
+Testing /File Erase...ok
+Testing /File List...ok
+Testing /File Import...ok
+Testing /File Dir...ok
+Testing /File New...ok
+Testing wildcards...ok
+Testing /File Import w/Long Name...ok
+```

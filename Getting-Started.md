@@ -111,9 +111,7 @@ Now move to the lower right corner of the range, and press <kbd>Enter</kbd> or <
 # Graphs
 
 The original Lotus 1-2-3 for UNIX required an [EGA](https://en.wikipedia.org/wiki/Enhanced_Graphics_Adapter) or [Hercules](https://en.wikipedia.org/wiki/Hercules_Graphics_Card) card to draw graphs, so we replaced it with a brand new implementation
-called `ttydraw`.
-
-This is surprisingly effective, and draws graphs using ASCII art.
+that draws graphs using ASCII art.
 
 See [Graphs](https://github.com/taviso/123elf/wiki/Graphs) for more information.
 
@@ -122,6 +120,20 @@ See [Graphs](https://github.com/taviso/123elf/wiki/Graphs) for more information.
 You can open and save files from `/File` menu, `Retrieve` will open an existing file.
 
 > Tip: The default save location is configurable, you can change it with `/Worksheet Global Default Dir`.
+
+## Multiple Files
+
+You can have multiple files open simultaneously using the `/File Open` menu. This is useful if you want to compare two worksheets.
+
+For example, you might want to open `jan_sales.wk3` and `feb_sales.wk3` simultaneously to compare the figures.
+
+To move between the sheets in open files, use <kbd>Ctrl</kbd>+<kbd>PgUp</kbd> and <kbd>Ctrl</kbd>+<kbd>PgDn</kbd>.
+
+You can also see a list of open files with `/File List Active`.
+
+> Tip: If you have many sheets and want to jump to the next file immediately, hit <kbd>Ctrl</kbd>+<kbd>End</kbd>.
+
+If you want to reference a range from another open file in a formula, use the syntax `@SUM(<<filename.wk3>>A:A1..B:2)`.
 
 # Macros
 

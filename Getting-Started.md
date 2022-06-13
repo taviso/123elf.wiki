@@ -82,7 +82,7 @@ Here is a table of the most common functions, press <kbd>F1</kbd> and select `@F
 | `@FIND`    | Calculates the position of the first occurrence search-string in string.
 | `@HLOOKUP` | Finds the contents of the cell in a specified lookup table.
 
-> Tip: Can't remember a formula name? Press <kbd>F3</kbd> to select from a list.
+> Tip: Can't remember a formula name? Type the `@`, then press <kbd>F3</kbd> to select from a list!
 
 ## Formatting
 

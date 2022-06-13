@@ -7,7 +7,7 @@ The first thing you need to know is the 1-2-3 menu is opened with <kbd>/</kbd>.
 
 If you ever change your mind or choose the wrong menu option, just press <kbd>Esc</kbd> to go back one level.
 
-From the menu you can navigate around with <kbd>←</kbd> and <kbd>→</kbd>, or just press the first letter of the option you want.
+From the menu you can navigate with <kbd>←</kbd> and <kbd>→</kbd>, or just press the first letter of the option you want.
 
 > Tip: The 1-2-3 menu is what allows advanced users to work so efficiently. You can perform complex operations with just a few keystrokes! For example, you can insert a new column with just <kbd>/</kbd><kbd>w</kbd><kbd>i</kbd><kbd>c</kbd><kbd>Enter</kbd>.
 

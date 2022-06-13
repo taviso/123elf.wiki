@@ -138,6 +138,8 @@ If you want to reference a range from another open file in a formula, use the sy
 
 You can split the screen between multiple sheets or files, either Horizontally or Vertically.
 
+The main benefit of using split windows rather than just opening two terminals is that 1-2-3 can synchronize your movement.
+
 ### Perspective Mode
 
 Perspective mode is a neat way to work with several sheets simultaneously.

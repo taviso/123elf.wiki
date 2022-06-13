@@ -140,7 +140,7 @@ You can split the screen between multiple sheets or files, either Horizontally o
 
 ### Perspective Mode
 
-Perspective mode is neat way to work with several sheets simultaneously.
+Perspective mode is a neat way to work with several sheets simultaneously.
 
 ![perspectivesa](https://user-images.githubusercontent.com/123814/173251674-cb29357d-8686-4dde-83bc-17c441957512.png)
 

@@ -222,6 +222,6 @@ The AutoExec macro is automatically executed when you open your worksheet, it ca
 
 ## Scripting
 
-Lotus macros can be extended beyond keystroke macros with branching logic, file I/O, external commands, interactive menus, and more. These features are beyond the scope of this introduction, but the full documentation is available [here](https://archive.org/details/lotus-1-2-3-release-3.1-reference/Lotus%201-2-3%20Release%203.1%20-%20Reference/).
+Lotus macros can be extended beyond keystroke macros with branching logic, subroutines, file I/O, external commands, interactive menus, and more. These features are beyond the scope of this introduction, but the full documentation is available [here](https://archive.org/details/lotus-1-2-3-release-3.1-reference/Lotus%201-2-3%20Release%203.1%20-%20Reference/).
 
 [^1]: Traditionally, Lotus uses <kbd>Alt</kbd>+<kbd>F4</kbd> for Undo, but that can be hard to enter on modern systems.

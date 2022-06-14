@@ -70,7 +70,7 @@ If you want to lock a row or column in place while moving around, use the `/Work
 
 # Formulas
 
-A value usually contains numbers, *@functions* and *cell references* and is used in calculations. It can also contain arithmetic operators like `+` and `-`.
+A value usually contains numbers, *@functions* and *cell references* and is used in calculations. You can also use the standard arithmetic operators like `+` and `-`.
 
 The primary difference between 1-2-3 formulas and any other spreadsheet you may have used is that functions begin with `@`.
 
@@ -88,17 +88,21 @@ Here is a table of the most common functions, press <kbd>F1</kbd> and select `@F
 
 ## Cell References
 
+You can use the contents of other cells in your formulas, just enter the address of the cell, like `A2`, or select it interactively by moving the cell pointer to the cell you want.
+
 ### Ranges
 
-Many operations in 1-2-3 operate on a group of cells, such as calculating the sum or average. This group is called a *range*.
+Many operations in 1-2-3 operate on more than one cell, such as calculating the sum or average. This is called a *range*.
 
 ![range](https://user-images.githubusercontent.com/123814/171979220-7c20db2a-f059-4836-9bd4-bb7d34624c5c.gif)
 
 To enter a range interactively, start typing the formula you want to use, for example `@SUM(`. Now use the <kbd>←</kbd>,<kbd>→</kbd>,<kbd>↑</kbd>,<kbd>↓</kbd> keys to move to the top left corner of the range. To tell 1-2-3 that you're selecting a range and not a single cell, press <kbd>.</kbd>.
 
-Now move to the lower right corner of the range, and press <kbd>Enter</kbd> or <kbd>)</kbd>. 1-2-3 will update the formula entry automatically for you. You can also just enter the cell addresses if you know them!
+Now move to the lower right corner of the range, and press <kbd>Enter</kbd>. 1-2-3 will update the formula entry automatically for you. You can also just enter the cell addresses if you know them!
 
 ### Absolute References
+
+If you want 1-2-3 to always use the same cell, even if you copy the formula somewhere else, just prefix it with a `$`, like `$A$2`.
 
 # Formatting
 
@@ -143,7 +147,9 @@ You can split the screen between multiple sheets or files, either Horizontally o
 
 The main benefit of using split windows is that 1-2-3 can synchronize your movement between two files or sheets, allowing you to compare figures easily.
 
-To switch between active windows, press <kbd>F6</kbd>, then <kbd>Ctrl</kbd>+<kbd>PgUp</kbd> or <kbd>Ctrl</kbd>+<kbd>PgDn</kbd>.
+To switch between active windows, press <kbd>F6</kbd>.
+
+![windows](https://user-images.githubusercontent.com/123814/173479012-50c8f06c-1f43-4e03-b730-cda37d666fad.gif)
 
 ### Perspective Mode
 

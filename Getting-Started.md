@@ -142,9 +142,9 @@ You can also see a list of open files with `/File List Active`.
 
 ## Windows
 
-You can split the screen between multiple sheets or files, either Horizontally or Vertically.
+You can split the screen between multiple files, either Horizontally or Vertically.
 
-The main benefit of using split windows is that 1-2-3 can synchronize your movement between two files or sheets, allowing you to compare figures easily.
+The main benefit of using split windows is that 1-2-3 can synchronize scrolling between two files or sheets, allowing you to compare figures easily.
 
 To switch between active windows, press <kbd>F6</kbd>.
 

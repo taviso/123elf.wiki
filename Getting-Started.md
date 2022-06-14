@@ -70,7 +70,9 @@ If you want to lock a row or column in place while moving around, use the `/Work
 
 # Formulas
 
-A value usually begins with numbers, `+`, `-` or `@` and is used in calculations. It can also contain formulas or cell references.  The primary difference between 1-2-3 formulas and any other spreadsheet you may have used is that formulas begin with `@`.
+A value usually contains numbers, *@functions* and *cell references* and is used in calculations. It can also contain arithmetic operators like `+` and `-`.
+
+The primary difference between 1-2-3 formulas and any other spreadsheet you may have used is that functions begin with `@`.
 
 Here is a table of the most common functions, press <kbd>F1</kbd> and select `@Function Index` for a complete list.
 
@@ -84,28 +86,33 @@ Here is a table of the most common functions, press <kbd>F1</kbd> and select `@F
 
 > Tip: Can't remember a formula name? Type the `@`, then press <kbd>F3</kbd> to select from a list!
 
-## Formatting
+In 1-2-3, `^` is the exponentiation operator and `&` is the string concatenation operator.
+
+## Cell References
+
+### Ranges
+
+Many operations in 1-2-3 operate on a group of cells, such as calculating the sum or average. This group is called a *range*.
+
+![range](https://user-images.githubusercontent.com/123814/171979220-7c20db2a-f059-4836-9bd4-bb7d34624c5c.gif)
+
+To enter a range interactively, start typing the formula you want to use, for example `@SUM(`. Now use the <kbd>←</kbd>,<kbd>→</kbd>,<kbd>↑</kbd>,<kbd>↓</kbd> keys to move to the top left corner of the range. To tell 1-2-3 that you're selecting a range and not a single cell, press <kbd>.</kbd>.
+
+Now move to the lower right corner of the range, and press <kbd>Enter</kbd> or <kbd>)</kbd>. 1-2-3 will update the formula entry automatically for you. You can also just enter the cell addresses if you know them!
+
+### Absolute References
+
+# Formatting
 
 There are many options for choosing how numbers are displayed (Currency, Scientific, Percentages, etc) and the level of precision you want. Select the format from the `/Range Format` menu.
 
-### Dates
+## Dates
 
 The best way to enter dates in 1-2-3 is to use the `@DATE` function, the syntax is `@DATE(Year, Month, Day)`. This will produce a *date number*, and you choose a formatting option in `/Range Format Date`.
 
 ![dates](https://user-images.githubusercontent.com/123814/172013513-6bf261ee-7135-45d7-bd01-e2e2fd36c17f.gif)
 
 > Tip: Want to create a heading for each month automatically? Use `/Data Fill`
-
-# Ranges
-
-Many operations in 1-2-3 operate on a group of cells, such as calculating the sum or average. This group is called a *range*.
-
-![range](https://user-images.githubusercontent.com/123814/171979220-7c20db2a-f059-4836-9bd4-bb7d34624c5c.gif)
-
-
-To enter a range interactively, start typing the formula you want to use, for example `@SUM(`. Now use the <kbd>←</kbd>,<kbd>→</kbd>,<kbd>↑</kbd>,<kbd>↓</kbd> keys to move to the top left corner of the range. To tell 1-2-3 that you're selecting a range and not a single cell, press <kbd>.</kbd>.
-
-Now move to the lower right corner of the range, and press <kbd>Enter</kbd> or <kbd>)</kbd>. 1-2-3 will update the formula entry automatically for you. You can also just enter the cell addresses if you know them!
 
 # Graphs
 
@@ -116,29 +123,29 @@ See [Graphs](https://github.com/taviso/123elf/wiki/Graphs) for more information.
 
 # Files
 
-You can open and save files from `/File` menu, `Retrieve` will open an existing file.
+You can open and save files from the `/File` menu, `/File Retrieve` will open an existing file.
 
 > Tip: The default save location is configurable, you can change it with `/Worksheet Global Default Dir`.
 
 ## Multiple Files
 
-You can have multiple files open simultaneously using the `/File Open` menu. This is useful if you want to compare two worksheets.
+You can open multiple files simultaneously using the `/File Open` menu. This is useful if you want to compare two worksheets.
 
-For example, you might want to open `jan_sales.wk3` and `feb_sales.wk3` simultaneously to compare the figures.
+For example, you might want to open `jan_sales.wk3` and `feb_sales.wk3` and compare the figures.
 
-To move between the sheets in open files, use <kbd>Ctrl</kbd>+<kbd>PgUp</kbd> and <kbd>Ctrl</kbd>+<kbd>PgDn</kbd>.
+To switch between all your open sheets, use <kbd>Ctrl</kbd>+<kbd>PgUp</kbd> and <kbd>Ctrl</kbd>+<kbd>PgDn</kbd>. When you reach the end of one file, you will move to the first sheet of the next file. To jump ahead to the next file immediately, hit <kbd>Ctrl</kbd>+<kbd>End</kbd> then <kbd>Ctrl</kbd>+<kbd>PgUp</kbd>.
 
 You can also see a list of open files with `/File List Active`.
 
-> Tip: If you have many sheets and want to jump to the next file immediately, hit <kbd>Ctrl</kbd>+<kbd>End</kbd>.
-
-If you want to reference a range from another open file in a formula, use the syntax `<<>>`, for example `@SUM(<<filename.wk3>>A:A1..B:2)`.
+> Tip: You can reference ranges from other files! Use the syntax `<<>>`, for example `@SUM(<<filename.wk3>>A:A1..B:2)`.
 
 ## Windows
 
 You can split the screen between multiple sheets or files, either Horizontally or Vertically.
 
-The main benefit of using split windows rather than just opening two terminals is that 1-2-3 can synchronize your movement.
+The main benefit of using split windows rather than just opening two terminals is that 1-2-3 can synchronize your movement between two files or sheets, allowing you to compare figures easily.
+
+To switch between active windows, press <kbd>F6</kbd>, then <kbd>Ctrl</kbd>+<kbd>PgUp</kbd> or <kbd>Ctrl</kbd>+<kbd>PgDn</kbd>.
 
 ### Perspective Mode
 
@@ -146,7 +153,7 @@ Perspective mode is a neat way to work with several sheets simultaneously.
 
 ![perspectivesa](https://user-images.githubusercontent.com/123814/173251674-cb29357d-8686-4dde-83bc-17c441957512.png)
 
-If you have multiple sheets or files open, try `/Worksheet Window Perspective` to enable it, and use <kbd>Ctrl</kbd>+<kbd>PgUp</kbd> and <kbd>Ctrl</kbd>+<kbd>PgDn</kbd> to move between them.
+If you have multiple sheets or files open, try `/Worksheet Window Perspective` to enable it. You can turn it off with `/Worksheet Window Clear`.
 
 # Macros
 

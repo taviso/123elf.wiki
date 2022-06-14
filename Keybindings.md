@@ -98,6 +98,16 @@ If you're using 1-2-3 over a very slow connection, you might need to adjust how 
 
 To do this, set the `$LOTUS_ESCAPE_TIMEOUT` environment variable to the number of *deciseconds* to wait for more input. The default is `1` decisecond, a setting of `10` would wait a whole second.
 
+## Rebinding Keys
+
+The macro keys, <kbd>Alt</kbd>+<kbd>A</kbd> to <kbd>Alt</kbd>+<kbd>Z</kbd>, can be bound to any function per-worksheet within 1-2-3.
+
+For example, you could assign `/fs~b` to <kbd>Alt</kbd>+<kbd>S</kbd> to make a "Quick Save" key.
+
+See the [introduction to macros](https://github.com/taviso/123elf/wiki/Getting-Started#macros) for more information.
+
+If you don't want to use the macro keys, you need to edit the keymaps. In the future, we hope to have a convenient tool that can do this for you.
+
 # Keymaps
 
 1-2-3 uses keymap files to map the keys you press to functions, these need to be regenerated for different terminals or if you want to rebind your keys.

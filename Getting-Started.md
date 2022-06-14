@@ -68,7 +68,7 @@ You can adjust the width of multiple columns simultaneously with `/Worksheet Col
 
 If you want to lock a row or column in place while moving around, use the `/Worksheet Titles` menu. This is often called *freezing*.
 
-# Formulas
+# Values and Formulas
 
 A value usually contains numbers, *@functions* and *cell references* and is used in calculations. You can also use the standard arithmetic operators like `+` and `-`.
 
@@ -81,14 +81,12 @@ Here is a table of the most common functions, press <kbd>F1</kbd> and select `@F
 | `@SUM`     | Adds the values in list.
 | `@AVG`     | Averages the values in list.
 | `@COUNT`   | Counts the number of nonblank cells in list of ranges.
-| `@FIND`    | Calculates the position of the first occurrence search-string in string.
-| `@HLOOKUP` | Finds the contents of the cell in a specified lookup table.
 
 > Tip: Can't remember a formula name? Type the `@`, then press <kbd>F3</kbd> to select from a list!
 
 ## Cell References
 
-You can use the contents of other cells in your formulas, just enter the address of the cell, like `A2`, or select it interactively by moving the cell pointer to the cell you want.
+You can use the contents of other cells in your formulas, just enter the address of the cell, like `A2`, or select it interactively by moving the cell pointer to the cell you want and pressing <kbd>Enter</kbd>.
 
 ### Ranges
 
@@ -104,11 +102,11 @@ Now move to the lower right corner of the range, and press <kbd>Enter</kbd>. 1-2
 
 If you want 1-2-3 to always use the same cell, even if you copy the formula somewhere else, just prefix it with a `$`, like `$A$2`.
 
-# Formatting
+## Formatting Values
 
 There are many options for choosing how numbers are displayed (Currency, Scientific, Percentages, etc) and the level of precision you want. Select the format from the `/Range Format` menu.
 
-## Dates
+### Dates
 
 The best way to enter dates in 1-2-3 is to use the `@DATE` function, the syntax is `@DATE(Year, Month, Day)`. This will produce a *date number*, and you choose a formatting option in `/Range Format Date`.
 
@@ -118,8 +116,9 @@ The best way to enter dates in 1-2-3 is to use the `@DATE` function, the syntax 
 
 # Graphs
 
-The original Lotus 1-2-3 for UNIX required an [EGA](https://en.wikipedia.org/wiki/Enhanced_Graphics_Adapter) or [Hercules](https://en.wikipedia.org/wiki/Hercules_Graphics_Card) card to draw graphs, so we replaced it with a brand new implementation
-that draws graphs using ASCII art.
+Lotus 1-2-3 supports several chart types, with many configurable options. Try pressing <kbd>F10</kbd> to see a sample graph of your data.
+
+If it doesn't look right, or you want to configure axis, legends, labels, colors or more you can use the `/Graph` menu.
 
 See [Graphs](https://github.com/taviso/123elf/wiki/Graphs) for more information.
 

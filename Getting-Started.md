@@ -86,8 +86,6 @@ Here is a table of the most common functions, press <kbd>F1</kbd> and select `@F
 
 > Tip: Can't remember a formula name? Type the `@`, then press <kbd>F3</kbd> to select from a list!
 
-In 1-2-3, `^` is the exponentiation operator and `&` is the string concatenation operator.
-
 ## Cell References
 
 ### Ranges
@@ -143,7 +141,7 @@ You can also see a list of open files with `/File List Active`.
 
 You can split the screen between multiple sheets or files, either Horizontally or Vertically.
 
-The main benefit of using split windows rather than just opening two terminals is that 1-2-3 can synchronize your movement between two files or sheets, allowing you to compare figures easily.
+The main benefit of using split windows is that 1-2-3 can synchronize your movement between two files or sheets, allowing you to compare figures easily.
 
 To switch between active windows, press <kbd>F6</kbd>, then <kbd>Ctrl</kbd>+<kbd>PgUp</kbd> or <kbd>Ctrl</kbd>+<kbd>PgDn</kbd>.
 

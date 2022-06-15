@@ -10,6 +10,10 @@ File linking uses the syntax `@SUM(<<dataset1.wk3>>A:A1..IV:123,<<dataset2.wk3>>
 
 There was a common trick among 1-2-3 users to mark a range _Unprotected_ using `/Range Unprot`, which highlights the range. 1-2-3 support more formatting options internally, but most are only visible when printing. This could be improved in future.
 
+#### Q. How do I copy values, not formulas?
+
+If you want to copy the *values* not the formulas, use the `/Range Value` option, instead of `/Copy`.
+
 #### Q. How do I import external data, like stock prices?
 
 You can import CSV data using `/File Import Numbers`, and even automate this with a [Keystroke Macro](https://github.com/taviso/123elf/wiki/Getting-Started#macros).
@@ -55,8 +59,4 @@ For example, maybe you want to import fresh data with `/File Import` when it's a
 That means move to cell `A5` in the current sheet, then use `/File Import Numbers` to import a csv file.
 
 Now your script can use `kill -USR2 $(pidof 123)` to inform 1-2-3 that it should update!
-
-#### Q. How do I copy values, not formulas?
-
-If you want to copy the *values* not the formulas, use the `/Range Value` option, instead of `/Copy`.
 

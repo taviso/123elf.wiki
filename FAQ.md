@@ -4,7 +4,7 @@ A worksheet can contain up to 256 sheets of 256 columns and 8192 rows, so about 
 
 A label can be up to 512 characters in length, and numbers should be in the range 1e-99 and 9.99e+99.
 
-File linking uses the syntax `@SUM(<<dataset1.wk3>>A:A1..IV:123,<<dataset2.wk3>>A:A1..IV:123)`, and so on. Please file an issue if you hit any issues testing the limits of 1-2-3, we would be interested to hear about it!
+File linking uses the syntax `@SUM(<<dataset1.wk3>>A:A1..IV:123,<<dataset2.wk3>>A:A1..IV:123)`, and so on. Please file an issue if you hit any problems testing the limits of 1-2-3, we would be interested to hear about it!
 
 #### Q. How do you make headings a different color?
 

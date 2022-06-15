@@ -29,3 +29,10 @@ curl -s "${api}?symbols=${1:-^GSPC}" | jq -r "${filter}"
 If you want to see a sample worksheet with this setup, I have an example here.
 
 See Also, [AutoExec macros](https://github.com/taviso/123elf/wiki/Getting-Started#autoexec-macros).
+
+#### Q. Why does my macro stop working after `{OPEN}` or `{IF}`?
+
+Some macro commands automatically advance the cell the macro is reading from, so you can't have one cell that contains more commands after `{OPEN}`, you need to put the next command or input in the next row in the range.
+
+It's unclear why 1-2-3 does this, but it is intentional and can't be changed now for compatibility.
+

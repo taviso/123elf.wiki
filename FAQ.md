@@ -1,3 +1,13 @@
+#### Q. What are the limits of a worksheet in 1-2-3?
+
+This is not an easy question to answer!
+
+A worksheet can contain up to 256 sheets of 256 columns and 8192 rows, so about five hundred million cells. However, if you split your data between multiple worksheets, then you can use "Linked Files", which allows you to use the data from one worksheet in another. There is no upper limit to the number of linked worksheets you can use.
+
+A label can be up to 512 characters in length, and numbers should be in the range 1e-99 and 9.99e+99.
+
+File linking uses the syntax `@SUM(<<dataset1.wk3>>A:A1..IV:123,<<dataset2.wk3>>A:A1..IV:123)`, and so on. Please file an issue if you hit any issues testing the limits of 1-2-3, we would be interested to hear about it!
+
 #### Q. How do you make headings a different color?
 
 There was a common trick among 1-2-3 users to mark a range _Unprotected_ using `/Range Unprot`, which highlights the range. 1-2-3 support more formatting options internally, but most are only visible when printing. This could be improved in future.

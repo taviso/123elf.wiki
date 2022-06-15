@@ -32,7 +32,7 @@ See Also, [AutoExec macros](https://github.com/taviso/123elf/wiki/Getting-Starte
 
 #### Q. Why does my macro stop working after `{OPEN}` or `{IF}`?
 
-Some macro commands automatically advance the cell the macro is reading from, so you can't have one cell that contains more commands after `{OPEN}`, you need to put the next command or input in the next row in the range.
+Some macro commands automatically advance the cell the macro is reading from, so you can't have one cell that contains more commands after `{OPEN}`. You can simply put the next part of the macro in the next row, which should be part of the same range.
 
 It's unclear why 1-2-3 does this, but it is intentional and can't be changed now for compatibility.
 

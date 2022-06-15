@@ -32,18 +32,18 @@ See Also, [AutoExec macros](https://github.com/taviso/123elf/wiki/Getting-Starte
 
 #### Q. Why does my macro stop working after `{OPEN}` or `{IF}`?
 
-Some macro commands automatically advance the cell the macro is reading from, so you can't have one cell that contains more commands after `{OPEN}`. You should continue the macro in the next row.
+Some macro commands automatically advance the cell the macro is reading from, so you can't have one cell that contains more commands after `{OPEN}`. You should continue the macro in the next cell.
 
 It's unclear why 1-2-3 does this, but it is intentional and can't be changed now for compatibility. This quirk wasn't documented in 123R3, but R4 did document it without any further explanation.
 
 #### Q. Can 1-2-3 automatically update data?
 
-Yes! If you create a macro called `\1`, it will be automatically executed when 1-2-3 receives a `SIGUSR2`.
+Yes! Normally you would bind a macro to <kbd>Alt</kbd>+<kbd>R</kbd> that will refresh any data, but if you want this to happen automatically you need to use the *Signal Macro*.
 
-To use this feature, create a macro that updates the data, then name it `\1` (use /Range Name Create).
+To use this feature, create a macro that updates the data, then name it `\1` (use `/Range Name Create`).
 
-For example, maybe you're importing data with `/File Import`, so your macro would look something like `{GOTO}A5~/fin{CE}/path/to/input.csv~`.
+For example, maybe you want to import fresh data with `/File Import` when it's available, so your macro would look something like `{GOTO}A5~/fin{CE}/path/to/input.csv~`.
 
 That means move to cell `A5` in the current sheet, then use `/File Import Numbers` to import a csv file.
 
-Now you script can use `kill -USR2 $(pidof 123)` to inform 1-2-3 that it should update!
+Now your script can use `kill -USR2 $(pidof 123)` to inform 1-2-3 that it should update!

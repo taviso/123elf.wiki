@@ -47,3 +47,8 @@ For example, maybe you want to import fresh data with `/File Import` when it's a
 That means move to cell `A5` in the current sheet, then use `/File Import Numbers` to import a csv file.
 
 Now your script can use `kill -USR2 $(pidof 123)` to inform 1-2-3 that it should update!
+
+#### Q. How do I copy values, not formulas?
+
+If you want to copy the *values* not the formulas, use the `/Range Value` option, instead of `/Copy`.
+

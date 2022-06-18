@@ -9,8 +9,8 @@ This page explains where to find Google Sheets functions in Lotus 1-2-3.
 | Edit → Cut                                    | `/Move`
 | Edit → Copy                                   | `/Copy`
 | Edit → Paste Special → Values Only            | `/Range Values`
-| Edit → Paste Special → Transposed             | `/Data`
-| Edit → Paste Special → Column Width Only      | `/Range Trans`
+| Edit → Paste Special → Transposed             | `/Data Trans`
+| Edit → Paste Special → Column Width Only      | `/Worksheet Column Column-Range`
 | Edit → Delete → Values                        | `/Range Erase`
 | Edit → Delete → Row                           | `/Worksheet Delete Row`
 | Edit → Delete → Column                        | `/Worksheet Delete Column`

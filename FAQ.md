@@ -1,6 +1,6 @@
 #### Q. What are the limits of a worksheet in 1-2-3?
 
-A worksheet can contain up to 256 sheets, and each sheet contains 256 columns and 8192 rows. However, if you split your data between multiple worksheets, then you can use "Linked Files", which allows you to use the data from one worksheet in another. There is no upper limit to the number of linked worksheets you can use.
+A worksheet can contain up to 256 sheets, and each sheet contains 256 columns and 8192 rows. However, if you split your data between multiple worksheets, then you can use "Linked Files", which allows you to use the data from one worksheet in another. There is no upper limit to the number of linked files you can use.
 
 A label can be up to 512 characters in length, and numbers should be in the range 1e-99 and 9.99e+99.
 

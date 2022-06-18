@@ -60,3 +60,10 @@ That means move to cell `A5` in the current sheet, then use `/File Import Number
 
 Now your script can use `kill -USR2 $(pidof 123)` to inform 1-2-3 that it should update!
 
+#### Q. How do I convert UNIX time to Lotus time?
+
+UNIX time is the number of seconds since 1970-1-1, Lotus time is the number of days since 1900-1-1, with the fractional part representing seconds.
+
+Therefore, you can use the formula `(unixtime / 86400)+@DATE(1970,1,1)`.
+
+You can display this as a time or date using the `/Range Format Date` menu.

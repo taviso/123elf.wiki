@@ -73,3 +73,9 @@ You can display this as a time or date using the `/Range Format Date` menu.
 Yes, if you send 1-2-3 a `SIGUSR1` it will create a screenshot in the current working directory. This was never documented, and probably for internal testing.
 
 There are undocumented @functions `@ISAAF()` and `@ISAPP()` but they don't seem to do anything.
+
+#### Q. What terminal size can I use?
+
+The original 1-2-3 UNIX release refused to start if your `$LINES` exceeded 90, and would crash if your terminal had more than 256 `$COLUMNS`.
+
+This has been fixed in the Linux port, which has no hardcoded limits on terminal size.

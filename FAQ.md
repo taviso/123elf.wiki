@@ -90,7 +90,7 @@ Yes, a port is underway (see [#86](https://github.com/taviso/123elf/pull/86)).
 
 #### Q. What does "Retrieve the file without a reservation" mean?
 
-The file is locked, either you or another user has the file open in another terminal.
+The file is locked, you or another user has the file open in another terminal.
 
 1-2-3 is asking if you would like to open the file anyway, in read-only mode. If you do open the file read-only, but decide you want to make changes, you can try to retrieve a reservation (i.e. a lock) from the `/File Admin Reservation` menu.
 

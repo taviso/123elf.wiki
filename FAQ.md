@@ -42,11 +42,11 @@ If you want to see a sample worksheet with this setup, I have an example [here](
 
 See Also, [AutoExec macros](https://github.com/taviso/123elf/wiki/Getting-Started#autoexec-macros).
 
-#### Q. Why does my macro stop working after `{OPEN}` or `{IF}`?
+#### Q. Why does my macro stop working after `{OPEN}`, `{READLN}`, or similar?
 
 Some macro commands automatically advance the cell the macro is reading from, so you can't have one cell that contains more commands after `{OPEN}`. You should continue the macro in the next cell.
 
-It's unclear why 1-2-3 does this, but it is intentional and can't be changed now for compatibility. This quirk wasn't documented in 123R3, but R4 did document it without any further explanation.
+This is so that you can specify actions on error, for example if `{OPEN}` fails.
 
 #### Q. Can 1-2-3 automatically update data?
 

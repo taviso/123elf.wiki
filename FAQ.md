@@ -87,3 +87,9 @@ Yes, it works perfectly under [WSL2](https://docs.microsoft.com/en-us/windows/ws
 #### Q. Can I use this port on FreeBSD/OpenBSD/NetBSD?
 
 Yes, a port is underway (see [#86](https://github.com/taviso/123elf/pull/86)).
+
+#### Q. What does "Retrieve the file without a reservation" mean?
+
+The file is locked, either you or another user has the file open somewhere else.
+
+

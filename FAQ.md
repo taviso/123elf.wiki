@@ -38,7 +38,7 @@ declare filter=".quoteResponse.result[].regularMarketPrice"
 curl -s "${api}?symbols=${1:-^GSPC}" | jq -r "${filter}"
 ```
 
-If you want to see a sample worksheet with this setup, I have an example here.
+If you want to see a sample worksheet with this setup, I have an example [here](https://lock.cmpxchg8b.com/files/findemo.wk3).
 
 See Also, [AutoExec macros](https://github.com/taviso/123elf/wiki/Getting-Started#autoexec-macros).
 

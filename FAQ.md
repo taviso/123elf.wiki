@@ -67,3 +67,9 @@ UNIX time is the number of seconds since 1970-1-1, Lotus time is the number of d
 Therefore, you can use the formula `(unixtime / 86400)+@DATE(1970,1,1)`.
 
 You can display this as a time or date using the `/Range Format Date` menu.
+
+#### Q. Are there any undocumented features?
+
+Yes, if you send 1-2-3 a `SIGUSR1` it will create a screenshot in the current working directory. This was never documented, and probably for internal testing.
+
+There are undocumented @functions `@ISAAF()` and `@ISAPP()` but they don't seem to do anything.

@@ -79,3 +79,11 @@ There are undocumented @functions `@ISAAF()` and `@ISAPP()` but they don't seem 
 The original 1-2-3 UNIX release refused to start if your `$LINES` exceeded 90, and would crash if your terminal had more than 256 `$COLUMNS`.
 
 This has been fixed in the Linux port, which has no hardcoded limits on terminal size.
+
+#### Q. Can I use this port on Windows?
+
+Yes, it works perfectly under [WSL2](https://docs.microsoft.com/en-us/windows/wsl/) on Windows 10 and higher.
+
+#### Q. Can I use this port on FreeBSD/OpenBSD/NetBSD?
+
+Yes, a port is underway (see [#86](https://github.com/taviso/123elf/pull/86)).

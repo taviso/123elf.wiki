@@ -98,3 +98,18 @@ If that doesn't work (the other user is still using it) you can save your change
 
 1-2-3 uses advisory locks, see `man 2 flock`.
 
+#### Q. How do I convert between bases?
+
+There is no base conversion @function, although we could add one in future.
+
+You have to do it the old-fashioned way!
+
+These can get unwieldy, for example, here is a formula to display the value in `A1` as 32-bit integer in hex.
+
+```
+@MID("0123456789ABCDEF",@MOD(A1,16^8)/16^7,1)&@MID("0123456789ABCDEF",@MOD(A1,16^7)/16^6,1)&@MID("01
+23456789ABCDEF",@MOD(A1,16^6)/16^5,1)&@MID("0123456789ABCDEF",@MOD(A1,16^5)/16^4,1)&@MID("0123456789
+ABCDEF",@MOD(A1,16^4)/16^3,1)&@MID("0123456789ABCDEF",@MOD(A1,16^3)/16^2,1)&@MID("0123456789ABCDEF",
+@MOD(A1,16^2)/16^1,1)&@MID("0123456789ABCDEF",@MOD(A1,16^1)/16^0,1)
+```
+

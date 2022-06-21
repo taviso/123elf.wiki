@@ -122,5 +122,3 @@ They came up with their own solution called [LMBCS](https://en.wikipedia.org/wik
 Internally, 1-2-3 stores everything in LMBCS, but it can only read and display ASCII. We're working on fixing this with full UTF-8 support, but this is a big job and the work is not complete (see #73).
 
 Until that work is finished, sometimes characters are transliterated (i.e. a similar looking ASCII symbol is displayed). The character is being stored correctly internally, you can check with `@CODE` and checking the reference table [here](https://archive.org/details/lotus-1-2-3-release-3.1-reference/Lotus%201-2-3%20Release%203.1%20-%20Reference/page/n639/mode/2up).
-
-If you don't see any character at all, then that character cannot currently be encoded in LMBCS, we're working on it!

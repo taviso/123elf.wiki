@@ -1,4 +1,4 @@
-123 works best as an interactive workbook, for entering, managing and querying moderate amounts of data.
+123 works best as an interactive workbook for entering, managing and querying moderate amounts of data.
 
 However, 123 can be used as a simple interactive database for small datasets!
 

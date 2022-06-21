@@ -104,7 +104,7 @@ There is no base conversion @function, although we could add one in future.
 
 You have to do it the old-fashioned way!
 
-These can get unwieldy, for example, here is a formula to display the value in `A1` as 32-bit integer in hex.
+These can get unwieldy, for example, here is a formula to display the value in `A1` as a 32-bit hex integer.
 
 ```
 @MID("0123456789ABCDEF",@MOD(A1,16^8)/16^7,1)&@MID("0123456789ABCDEF",@MOD(A1,16^7)/16^6,1)&@MID("01
@@ -113,3 +113,14 @@ ABCDEF",@MOD(A1,16^4)/16^3,1)&@MID("0123456789ABCDEF",@MOD(A1,16^3)/16^2,1)&@MID
 @MOD(A1,16^2)/16^1,1)&@MID("0123456789ABCDEF",@MOD(A1,16^1)/16^0,1)
 ```
 
+#### Q. If I enter a non-ASCII character, why do I get a similar-looking but incorrect symbol?
+
+1-2-3 predates Unicode, but Lotus had the foresight to know that codepages were not the answer.
+
+They came up with their own solution called [LMBCS](https://en.wikipedia.org/wiki/Lmbcs).
+
+Internally, 1-2-3 stores everything in LMBCS, but it can only read and display ASCII. We're working on fixing this with full UTF-8 support, but this is a big job and the work is not complete (see #73).
+
+Until that work is finished, sometimes characters are transliterated (i.e. a similar looking ASCII symbol is displayed). The character is being stored correctly internally, you can check with `@CODE` and checking the reference table [here](https://archive.org/details/lotus-1-2-3-release-3.1-reference/Lotus%201-2-3%20Release%203.1%20-%20Reference/page/n639/mode/2up).
+
+If you don't see any character at all, then that character cannot currently be encoded in LMBCS, we're working on it!

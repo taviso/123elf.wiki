@@ -104,17 +104,10 @@ There is no base conversion @function, although we could add one in future.
 
 You have to do it the old-fashioned way!
 
-These can get long, for example, here is a formula to display the value in `A1` as a 32-bit hex integer.
+These can get long, for example, here is a formula to display the value in `A1` as a 32-bit hex integer using `@MID` and `@MOD`.
 
 ```
-@MID("0123456789ABCDEF",@MOD(A1/2^28,16),1)
-&@MID("0123456789ABCDEF",@MOD(A1/2^24,16),1)
-&@MID("0123456789ABCDEF",@MOD(A1/2^20,16),1)
-&@MID("0123456789ABCDEF",@MOD(A1/2^16,16),1)
-&@MID("0123456789ABCDEF",@MOD(A1/2^12,16),1)
-&@MID("0123456789ABCDEF",@MOD(A1/2^8,16),1)
-&@MID("0123456789ABCDEF",@MOD(A1/2^4,16),1)
-&@MID("0123456789ABCDEF",@MOD(A1,16),1)
+@MID("0123456789ABCDEF",@MOD(A1/2^28,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^24,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^20,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^16,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^12,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^8,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^4,16),1)&@MID("0123456789ABCDEF",@MOD(A1,16),1)
 ```
 
 #### Q. If I enter a non-ASCII character, why do I get a similar-looking but incorrect symbol?

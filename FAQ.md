@@ -110,7 +110,7 @@ These can get unwieldy, for example, here is a formula to display the value in `
 @MID("0123456789ABCDEF",@MOD(A1,16^8)/16^7,1)&@MID("0123456789ABCDEF",@MOD(A1,16^7)/16^6,1)&@MID("01
 23456789ABCDEF",@MOD(A1,16^6)/16^5,1)&@MID("0123456789ABCDEF",@MOD(A1,16^5)/16^4,1)&@MID("0123456789
 ABCDEF",@MOD(A1,16^4)/16^3,1)&@MID("0123456789ABCDEF",@MOD(A1,16^3)/16^2,1)&@MID("0123456789ABCDEF",
-@MOD(A1,16^2)/16^1,1)&@MID("0123456789ABCDEF",@MOD(A1,16^1)/16^0,1)
+@MOD(A1,16^2)/16,1)&@MID("0123456789ABCDEF",@MOD(A1,16),1)
 ```
 
 #### Q. If I enter a non-ASCII character, why do I get a similar-looking but incorrect symbol?

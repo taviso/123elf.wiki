@@ -14,9 +14,13 @@ There was a common trick among 1-2-3 users to mark a range _Unprotected_ using `
 
 If you want to copy the *values* not the formulas, use the `/Range Value` option, instead of `/Copy`.
 
+#### Q. How do I convert labels to values?
+
+Use Format Lines, `/Data Parse Format Create`. See [here](https://github.com/taviso/123elf/wiki/Database#format-lines) for a tutorial.
+
 #### Q. How do I import external data, like stock prices?
 
-You can import CSV data using `/File Import Numbers`, and even automate this with a [Keystroke Macro](https://github.com/taviso/123elf/wiki/Getting-Started#macros).
+You can import CSV using `/File Import Numbers`, and even automate this with a [Keystroke Macro](https://github.com/taviso/123elf/wiki/Getting-Started#macros). See [here](https://github.com/taviso/123elf/wiki/Database#importing-data) for more information.
 
 Alternatively, you can write a macro that runs commands and reads the output. I use a macro like this to fetch stock prices (simplified):
 
@@ -125,3 +129,4 @@ They came up with their own solution called [LMBCS](https://en.wikipedia.org/wik
 Internally, 1-2-3 stores everything in LMBCS, but it can only read and display ASCII. We're working on fixing this with full UTF-8 support, but this is a big job and the work is not complete (see #73).
 
 Until that work is finished, sometimes characters are transliterated (i.e. a similar looking ASCII symbol is displayed). The character is being stored correctly internally, you can check with `@CODE` and checking the reference table [here](https://archive.org/details/lotus-1-2-3-release-3.1-reference/Lotus%201-2-3%20Release%203.1%20-%20Reference/page/n639/mode/2up).
+

@@ -52,6 +52,7 @@ Format lines can be used to parse complex input lines, and are especially useful
 #### csvtool
 #### split
 #### Import Macros
+# Lookup Tables
 # 3-D Ranges
 # Data Queries
 ## Criteria

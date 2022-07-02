@@ -22,7 +22,7 @@ If you have a column of labels that you want converted into values, Format Lines
 
 Let's start with a simple example, a column that contains a label that should be a value.
 
-In this sheet you can see the Market cap column contains labels, that should be values.
+In the screenshot below you can see the Marketcap column contains labels instead of values.
 
 ![labels](https://user-images.githubusercontent.com/123814/177012204-2cf1ef5e-e029-4d87-8d60-7f9f73e9d4c1.png)
 

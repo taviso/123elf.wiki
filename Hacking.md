@@ -74,3 +74,13 @@ Testing /File New...ok
 Testing wildcards...ok
 Testing /File Import w/Long Name...ok
 ```
+
+# VMRs
+
+If you look at the 1-2-3 internals you will probably notice the VMR logic. 1-2-3 supported DOS, where programs needed to use [Expanded Memory](https://en.wikipedia.org/wiki/Expanded_Memory_Specification) to access more than 640k of memory. This isn't necessary on SysV/386 or other platforms with a non-segmented address space, but these details are abstracted away so the same code can be used with or without EMS.
+
+VMR (I don't know what it stands for, maybe Virtual Memory Range?) is that abstraction.
+
+On UNIX this code seems redundant, just passing around pointers in a weird way, but on DOS this would bank swap in a different memory range.
+
+You don't have to use VMRs in any new code, but you might need to setup the pointers to make sure existing code works.

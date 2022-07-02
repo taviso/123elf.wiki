@@ -1,12 +1,12 @@
 123 works best as an interactive workbook for entering, managing and querying moderate amounts of data.
 
-However, 123 can be used as a simple interactive database for small datasets!
+However, 123 can be used as a simple interactive database!
 
-This page works through an example of the database features.
+This page works through an example of some of the database features.
 
 # Importing Data
 
-123 can import and parse plain text, such as logfiles, or comma separated values. 
+123 can import comma (or tab) separated values, and parse plain text such as logfiles.
 
 ## CSV
 
@@ -24,7 +24,7 @@ Let's start with a simple example, a column that contains a label that should be
 
 In this sheet you can see the Market cap column contains labels, that should be values.
 
-![image](https://user-images.githubusercontent.com/123814/176966178-3d0c0abb-334d-41c3-a961-a0b155ea4abe.png)
+![labels](https://user-images.githubusercontent.com/123814/177012204-2cf1ef5e-e029-4d87-8d60-7f9f73e9d4c1.png)
 
 1. Move to the top of the column, and use `/Data Parse Format Create`, this will create a Format Line.
 2. You can edit the format if you like, but in this case the default is correct.
@@ -47,12 +47,28 @@ Format lines can be used to parse complex input lines, and are especially useful
 | > |  Represents any character in a data block.                  |
 | * |  Represents a blank space between data blocks.              |
 
-## Limits
 ### Tips
+
+Two tools that you might find useful when importing datasets into 1-2-3 are `csvtool` and `split`.
+
 #### csvtool
+
+You can use `csvtool` to quote columns that should contain labels. For example,
+
+```
+$ csvtool format '"%2","%3","%5","%8"\n' dataset.csv > import.csv
+```
+
 #### split
-#### Import Macros
+
+You can use the standard `split` utility to break up a large dataset into sheets. For example,
+
+```
+$ split -l 8192 import.csv
+```
+
 # Lookup Tables
+
 # 3-D Ranges
 # Data Queries
 ## Criteria

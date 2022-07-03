@@ -18,7 +18,9 @@ Use Format Lines, `/Data Parse Format Create`. See [here](https://github.com/tav
 
 #### Q. How can I identify the formulas in a large worksheet?
 
-Use map mode, `/Worksheet Window Map Enable`. The worksheet will zoom out and show formulas as `+`, values as `#` and labels as `"`. Hit <kbd>Enter</kbd> to exit map mode when you're done.
+Use map mode, `/Worksheet Window Map Enable`. The worksheet will zoom out and show formulas as `+`, values as `#` and labels as `"`.
+
+Hit <kbd>Enter</kbd> to exit map mode when you're done.
 
 #### Q. How do I import external data, like stock prices?
 

@@ -4,8 +4,6 @@ A worksheet can contain up to 256 sheets, and each sheet contains 256 columns an
 
 A label can be up to 512 characters in length, and numbers should be in the range 1e-99 and 9.99e+99.
 
-File linking uses the syntax `@SUM(<<dataset1.wk3>>STATS)` or `<<dataset2.wk3>>A:A1`, and so on. Please file an issue if you hit any problems testing the limits of 1-2-3, we would be interested to hear about it!
-
 #### Q. How do you make headings a different color?
 
 There was a common trick among 1-2-3 users to mark a range _Unprotected_ using `/Range Unprot`, which highlights the range. 1-2-3 support more formatting options internally, but most are only visible when printing. This could be improved in future.
@@ -17,6 +15,10 @@ If you want to copy the *values* not the formulas, use the `/Range Value` option
 #### Q. How do I convert labels to values?
 
 Use Format Lines, `/Data Parse Format Create`. See [here](https://github.com/taviso/123elf/wiki/Database#format-lines) for a tutorial.
+
+#### Q. How can I identify the formulas in a large worksheet?
+
+Use map mode, `/Worksheet Window Map Enable`. The worksheet will zoom out and show formulas as `+`, values as `#` and labels as `"`. Hit <kbd>Enter</kbd> to exit map mode when you're done.
 
 #### Q. How do I import external data, like stock prices?
 

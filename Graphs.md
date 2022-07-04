@@ -9,6 +9,12 @@ The solution we use is replacing the graphics routines with a library called tty
 
 The standard shortcut to view a graph is <kbd>F10</kbd>. If you don't configure any options, Lotus will try to guess what you want. If you want to change options, such as labels, colors, ranges then use the `/Graph` menu.
 
+## Graph Window
+
+You can view a graph and a worksheet simultaneously, to do this use `/Worksheet Window Graph`
+
+![image](https://user-images.githubusercontent.com/123814/177226424-8eebb56c-15df-42b1-9e93-d50d3f3f38d2.png)
+
 # Hatching
 # Colors
 # Graph Types

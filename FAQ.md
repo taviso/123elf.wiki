@@ -134,3 +134,25 @@ Internally, 1-2-3 stores everything in LMBCS, but it can only read and display A
 
 Until that work is finished, sometimes characters are transliterated (i.e. a similar looking ASCII symbol is displayed). The character is being stored correctly internally, you can check with `@CODE` and checking the reference table [here](https://archive.org/details/lotus-1-2-3-release-3.1-reference/Lotus%201-2-3%20Release%203.1%20-%20Reference/page/n639/mode/2up).
 
+#### Q. I don't see all of my worksheet, what is going on?
+
+There are various settings that could cause this, try these:
+
+- There might be an empty window, try `/Worksheet Window Clear`.
+- Do you have Titles obscuring data? Try `/Worksheet Titles Clear`
+- Do you have any hidden columns? Try `/Worksheet Column Display`, hidden columns will be temporarily visible with an `*`.
+- Are there hidden worksheets? Try `/Worksheet Hide Disable`.
+- Cell contents can be hidden with `/Range Format Hidden`, move the cell pointer to the cell and the contents will be displayed in the control panel at the top.
+- Is the file sealed? This can disable some options, try unsealing it with `/File Admin Seal Disable`.
+
+If you still can't solve the mystery, please open an issue.
+
+#### Q. I forgot the password for a sealed file, how do I recover it?
+
+Sealing is not really a security feature, the password is stored in the file in plain text.
+
+You can just run `strings worksheet.wk3`, and it should be visible in the output.
+
+
+
+

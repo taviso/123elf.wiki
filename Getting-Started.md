@@ -112,6 +112,8 @@ The best way to enter dates in 1-2-3 is to use the `@DATE` function, the syntax 
 
 ![dates](https://user-images.githubusercontent.com/123814/172013513-6bf261ee-7135-45d7-bd01-e2e2fd36c17f.gif)
 
+You can also directly enter dates in the form `22-Jul-2022`, which will be converted into a *date number*. 
+
 > Tip: Want to create a heading for each month automatically? Use `/Data Fill`
 
 # Graphs

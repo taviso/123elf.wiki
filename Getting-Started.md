@@ -140,7 +140,7 @@ To switch between all your open sheets, use <kbd>Ctrl</kbd>+<kbd>PgUp</kbd> and 
 
 You can also see a list of open files with `/File List Active`.
 
-> Tip: You can reference ranges from other files! Use the syntax `<<>>`, for example `@SUM(<<filename.wk3>>A:A1..B:2)`.
+> Tip: You can reference ranges from other files! Use the syntax `<<>>`, for example `@SUM(<<filename.wk3>>A:A1..B:A2)`.
 
 ## Windows
 

@@ -143,7 +143,6 @@ There are various settings that could cause this, try these:
 - Do you have any hidden columns? Try `/Worksheet Column Display`, hidden columns will be temporarily visible with an `*`.
 - Are there hidden worksheets? Try `/Worksheet Hide Disable`.
 - Cell contents can be hidden with `/Range Format Hidden`, move the cell pointer to the cell and the contents will be displayed in the control panel at the top.
-- Is the file sealed? This can disable some options, try unsealing it with `/File Admin Seal Disable`.
 
 If you still can't solve the mystery, please open an issue.
 

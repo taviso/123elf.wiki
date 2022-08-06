@@ -10,7 +10,7 @@ There was a common trick among 1-2-3 users to mark a range _Unprotected_ using `
 
 #### Q. How do I copy values, not formulas?
 
-If you want to copy the *values* not the formulas, use the `/Range Value` option, instead of `/Copy`.
+Use the `/Range Value` option, instead of `/Copy`.
 
 #### Q. How do I convert labels to values?
 

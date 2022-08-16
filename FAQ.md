@@ -154,6 +154,6 @@ You can just run `strings worksheet.wk3`, and it should be visible in the output
 
 #### Q. How do I use the break function to stop a macro?
 
-Use <kbd>Ctrl</kbd>-<kbd>C</kbd>, this is different to how DOS worked.
+Use <kbd>Ctrl</kbd>+<kbd>C</kbd>, this is different to how DOS worked.
 
 

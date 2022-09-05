@@ -5,6 +5,8 @@ The solution we use is replacing the graphics routines with a library called tty
 ![123-sinewave](https://user-images.githubusercontent.com/123814/170833723-b51bda4f-91b0-4ea9-aeb3-903777f2c69e.gif)
 
 
+> Note: If you export your graphs as CGM files, you can use them in your [WordPerfect](https://github.com/taviso/wpunix) documents!
+
 # Using Graphs
 
 The standard shortcut to view a graph is <kbd>F10</kbd>. If you don't configure any options, Lotus will try to guess what you want. If you want to change options, such as labels, colors, ranges then use the `/Graph` menu.

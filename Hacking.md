@@ -44,6 +44,8 @@ This way you navigate the tree to figure out what the user just pressed. There i
 
 This is relatively easy to fix, but is not currently automated.
 
+See also, [[Keybindings#keymaps]].
+
 # Testing
 
 There is a script in the `test` subdirectory that tries to use macros to verify various features are working correctly.

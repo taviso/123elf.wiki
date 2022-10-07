@@ -104,7 +104,7 @@ The file is locked, you or another user has the file open in another terminal.
 
 If that doesn't work (the other user is still using it) you can save your changes to a different file.
 
-1-2-3 uses advisory locks, see `man 2 flock`.
+1-2-3 uses advisory locks, see `man 2 flock`. You can use the standard `lslocks` command to see which process holds the lock.
 
 #### Q. How do I convert between bases?
 

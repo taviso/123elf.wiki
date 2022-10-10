@@ -80,7 +80,7 @@ You can display this as a time or date using the `/Range Format Date` menu.
 
 Yes, if you send 1-2-3 a `SIGUSR1` it will create a screenshot in the current working directory. This was never documented, and probably for internal testing.
 
-There are undocumented @functions `@ISAAF()` and `@ISAPP()` but they don't seem to do anything.
+There are undocumented @functions `@ISAAF()` and `@ISAPP()` but they don't do anything on UNIX.
 
 #### Q. What terminal size can I use?
 

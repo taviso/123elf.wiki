@@ -10,8 +10,8 @@ These are the default key bindings used by Lotus 1-2-3 in Xterm and Xterm-compat
 | {DOWN}         | Down Arrow    | Down Arrow         | `\E[B`
 | {LEFT}         | Left Arrow    | Left Arrow         | `\E[D`
 | {RIGHT}        | Right Arrow   | Right Arrow        | `\E[C`
-| {PG UP}        | Pg Up         | Pg Up              | `\E[5~`
-| {PG DN}        | Pg Dn         | Pg Dn              | `\E[6~`
+| {PGUP}         | Pg Up         | Pg Up              | `\E[5~`
+| {PGDN}         | Pg Dn         | Pg Dn              | `\E[6~`
 | {BIG LEFT}     | Ctrl-Left     | Ctrl Left Arrow    | `\E[1;5D`
 | {BIG RIGHT}    | Ctrl-Right    | Ctrl Right Arrow   | `\E[1;5C`
 | {NEXT SHEET}   | Ctrl-Pg Up    | Ctrl Pg Up         | `\E[5;5~`

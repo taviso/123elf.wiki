@@ -7,3 +7,7 @@ You probably know that you can press <kbd>F3</kbd> while entering a formula to s
 ##### Repeating Keys
 
 When writing macros, you often want to skip n rows or columns ahead. Rather than `{L}{L}{L}{L}` You can write `{L 4}` to move left 4 columns. This works for most keys.
+
+##### Expert Puzzles
+
+If you're a 123 expert, try [these puzzles](https://archive.org/details/123TESTS_ZIP).

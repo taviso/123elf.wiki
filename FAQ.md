@@ -68,14 +68,6 @@ That means move to cell `A5` in the current sheet, then use `/File Import Number
 
 Now your script can use `kill -USR2 $(pidof 123)` to inform 1-2-3 that it should update!
 
-#### Q. How do I convert UNIX time to Lotus time?
-
-UNIX time is the number of seconds since 1970-1-1, Lotus time is the number of days since 1900-1-1, with the fractional part representing intraday seconds.
-
-Therefore, you can use the formula `(unixtime / 86400)+@DATE(1970,1,1)`.
-
-You can display this as a time or date using the `/Range Format Date` menu.
-
 #### Q. Are there any undocumented features?
 
 Yes, if you send 1-2-3 a `SIGUSR1` it will create a screenshot in the current working directory. This was never documented, and probably for internal testing.
@@ -156,4 +148,19 @@ You can just run `strings worksheet.wk3`, and it should be visible in the output
 
 Use <kbd>Ctrl</kbd>+<kbd>C</kbd>, this is different to how macro debugging worked on DOS.
 
+## Time & Date
+
+#### Q. How can I calculate the day of the week from a date number?
+
+You can use the formula `@MOD(date, 7)`, which will give a number indicating the day (0 = Sat, 1 = Sun, 2 = Mon, and so on).
+
+If you need the day as a string, you can use `@CHOOSE(@MOD(@TODAY, 7), "Sat", "Sun", "Mon", "Tue", "Wed", "Thu", "Fri")`.
+
+#### Q. How do I convert UNIX time to Lotus time?
+
+UNIX time is the number of seconds since 1970-1-1, Lotus time is the number of days since 1900-1-1, with the fractional part representing intraday seconds.
+
+Therefore, you can use the formula `(unixtime / 86400)+@DATE(1970, 1, 1)`.
+
+You can display this as a time or date using the `/Range Format Date` menu.
 

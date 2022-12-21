@@ -116,6 +116,8 @@ You can also directly enter dates in the form `22-Jul-2022`, which will be conve
 
 > Tip: Want to create a heading for each month automatically? Use `/Data Fill`
 
+If you are recording times, you can enter them in the format `11:32`. These will be automatically converted on entry, just set the format option to view them.
+
 # Graphs
 
 Lotus 1-2-3 supports several chart types, with many configurable options. Try pressing <kbd>F10</kbd> to see a sample graph of your data.

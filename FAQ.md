@@ -166,3 +166,20 @@ Therefore, you can use the formula `(unixtime / 86400)+@DATE(1970, 1, 1)`.
 
 You can display this as a time or date using the `/Range Format Date` menu.
 
+#### Q. How do I calculate next month or last month?
+
+You can't just add or subtract 1 from `@MONTH()`, because in December that would result in the invalid month `13`.
+
+You can use `@MOD(@MONTH(@NOW), 12) + 1`.
+
+#### Q. How many days are in this month?
+
+You can simply subtract the first day of next month from the first day of this month.
+
+Actually, that's not simple at all, because you also need to handle year wrap in December. Here is a surprisingly complicated solution.
+
+```
+@DATE(@YEAR(@TODAY)+(@MONTH(@TODAY)=12),@MOD(@MONTH(@TODAY),12)+1,1)-@DATE(@YEAR(@TODAY),@MONTH(@TODAY),1)
+```
+
+You can replace `@TODAY` with a cell containing a date number, as necessary.

@@ -170,7 +170,7 @@ You can display this as a time or date using the `/Range Format Date` menu.
 
 #### Q. How many days are in this month?
 
-You can simply subtract the first day of next month from the first day of this month.
+You can subtract the first day of next month from the first day of this month.
 
 Here is a surprisingly complicated solution.
 

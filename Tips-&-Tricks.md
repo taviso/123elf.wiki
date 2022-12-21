@@ -8,7 +8,7 @@ You probably know that you can press <kbd>F3</kbd> while entering a formula to s
 
 When writing macros, you often want to skip n rows or columns ahead. Rather than `{L}{L}{L}{L}` You can write `{L 4}` to move left 4 columns. This works for most keys.
 
-You might not know that it doesn't have to be a constant - the count can be a cell (e.g. `A:A34`), named range, or an expression (e.g. `@COUNT(A1..A8192)`) too!
+You might not know that the count can be a cell (e.g. `A:A34`), named range, or an expression (e.g. `@COUNT(A1..A8192)`) too!
 
 ##### Expert Puzzles
 

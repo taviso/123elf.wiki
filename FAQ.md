@@ -50,12 +50,6 @@ If you want to see a sample worksheet with this setup, I have an example [here](
 
 See Also, [AutoExec macros](https://github.com/taviso/123elf/wiki/Getting-Started#autoexec-macros).
 
-#### Q. Why does my macro stop working after `{OPEN}`, `{READLN}`, or similar?
-
-Some macro commands automatically advance the cell the macro is reading from, so you can't have one cell that contains more commands after `{OPEN}`. You should continue the macro in the next cell.
-
-This is so that you can specify actions on error, for example if `{OPEN}` fails.
-
 #### Q. Can 1-2-3 automatically update data?
 
 Yes! Normally you would bind a macro to <kbd>Alt</kbd>+<kbd>R</kbd> that will refresh any data, but if you want this to happen automatically you need to use the *Signal Macro*.
@@ -144,9 +138,17 @@ Sealing is not really a security feature, the password is stored in the file in 
 
 You can just run `strings worksheet.wk3`, and it should be visible in the output.
 
+## Macros
+
 #### Q. How do I use the break function to stop a macro?
 
 Use <kbd>Ctrl</kbd>+<kbd>C</kbd>, this is different to how macro debugging worked on DOS.
+
+#### Q. Why does my macro stop working after `{OPEN}`, `{READLN}`, or similar?
+
+Some macro commands automatically advance the cell the macro is reading from, so you can't have one cell that contains more commands after `{OPEN}`. You should continue the macro in the next cell.
+
+This is so that you can specify actions on error, for example if `{OPEN}` fails.
 
 ## Time & Date
 

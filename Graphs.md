@@ -22,3 +22,7 @@ You can view a graph and a worksheet simultaneously, to do this use `/Worksheet 
 # Graph Types
 # Ranges
 # Legends
+# Graph Tips
+
+If you're plotting lots of data points, the labels can get crowded and difficult to read. Set the `/Graph Options Scale Skip` factor to skip every nth label. This doesn't change what data is graphed, just how the labels are displayed.
+

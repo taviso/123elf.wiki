@@ -158,6 +158,8 @@ You can use the formula `@MOD(date, 7)`, which will give a number indicating the
 
 If you need the day as a string, you can use `@CHOOSE(@MOD(@TODAY, 7), "Sat", "Sun", "Mon", "Tue", "Wed", "Thu", "Fri")`.
 
+> Note: This will only return the correct weekday for dates **after** March 1st 1900, the reason is described [here](https://learn.microsoft.com/en-us/office/troubleshoot/excel/wrongly-assumes-1900-is-leap-year).
+
 #### Q. How do I convert UNIX time to Lotus time?
 
 UNIX time is the number of seconds since 1970-1-1, Lotus time is the number of days since 1900-1-1, with the fractional part representing intraday seconds.

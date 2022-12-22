@@ -168,7 +168,7 @@ Therefore, you can use the formula `(unixtime / 86400)+@DATE(1970, 1, 1)`.
 
 You can display this as a time or date using the `/Range Format Date` menu.
 
-#### Q. How many days are in this month?
+#### Q. How do I find the number of days in this/last/next month?
 
 You can subtract the first day of next month from the first day of this month.
 

@@ -144,6 +144,8 @@ You can just run `strings worksheet.wk3`, and it should be visible in the output
 
 Use <kbd>Ctrl</kbd>+<kbd>C</kbd>, this is different to how macro debugging worked on DOS.
 
+You might use this if you're debugging a macro in `STEP` mode, or you want to interrupt a macro that uses `{?}`.
+
 #### Q. Why does my macro stop working after `{OPEN}`, `{READLN}`, or similar?
 
 Some macro commands automatically advance the cell the macro is reading from, so you can't have one cell that contains more commands after `{OPEN}`. You should continue the macro in the next cell.

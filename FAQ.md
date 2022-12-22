@@ -180,4 +180,4 @@ Here is a surprisingly complicated solution.
 
 You can replace `@TODAY` with a cell containing a date number, as necessary.
 
-The reason this formula is so complicated is because it needs to handle year wrap in December, otherwise it would be simple.
+The reason this formula is so complicated is because it needs to handle year rollover in December, otherwise it would be simple.

@@ -152,6 +152,10 @@ Some macro commands automatically advance the cell the macro is reading from, so
 
 This is so that you can specify actions on error, for example if `{OPEN}` fails.
 
+#### Q. The `{FC}` command ignores titles, do I have to disable them?
+
+No, you can use `{GOTO}A:A1~` instead.
+
 ## Time & Date
 
 #### Q. How can I calculate the day of the week from a date number?

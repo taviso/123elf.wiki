@@ -13,3 +13,9 @@ You might not know that the count can be a cell (e.g. `A:A34`), named range, or 
 ##### Expert Puzzles
 
 If you're a 123 expert, try [these puzzles](https://archive.org/details/123TESTS_ZIP).
+
+##### Escaping Menus
+
+If you're several levels deep in a menu, returning to `READY` mode can require hitting <kbd>Esc</kbd> quite a few times.
+
+In most cases, you can just hit <kbd>Ctrl</kbd>+<kbd>c</kbd> instead to return to `READY` mode immediately.

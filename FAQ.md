@@ -192,19 +192,19 @@ The reason this formula is so complicated is because it needs to handle year rol
 
 #### Q. How can I use range offsets?
 
-Perhaps you want to sum the last n columns of a table without hardcoding the start cell.
+It is easy to pick the nth cell in a range using `@INDEX`, and that can be combined with `@COUNT` to pick the last occupied cell in a table.
 
-It is easy to pick the nth cell in a range using `@INDEX`, but it is a little trickier to do that for a range as there is no `@OFFSET` function in 123.
+It is a little trickier to do that for a range as there is no `@OFFSET` function in 1-2-3. For example, perhaps you want to sum the last n columns of a table without hardcoding the start cell.
 
 The solution is to use `@@` and `@COORD`. `@COORD` creates a cell address from a number, and `@@` creates a cell address from a string.
 
 Combining those together, here is the `@SUM` of the last 12 occupied cells in row `A:A`:
 
 ```
-@SUM(@@(@COORD(1, @COUNT(A1..IV1) - 12, 1, 1) & "..IV1"))
+@SUM(@@(@COORD(1, @COUNT(A1..IV1) - 11, 1, 1) & "..IV1"))
 ```
 
-This uses `@COUNT` to find out how many columns are occupied in the row. Then `@COORD` can make a start and/or end cell.
+This uses `@COUNT` to find out how many columns are occupied in the row, then counts 11 columns backwards. Then `@COORD` can translate that into a start and/or end cell.
 
-If we concatenate those together with `&` and the range operator `..`, `@@` will turn it into a range for `@SUM`.
+If we concatenate that (`&`) with the range operator `..`, `@@` will turn it into a range for `@SUM`.
 

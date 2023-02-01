@@ -201,7 +201,7 @@ The solution is to use `@@` and `@COORD`. `@COORD` creates a cell address as a s
 Combining those together, we can make a string range. Here is the `@SUM` of the last 12 occupied cells in row `A:A`:
 
 ```
-@SUM(@@(@COORD(1,@COUNT(A1..IV1),1,1) & ".." & @COORD(1,@COUNT(A1..IV1)-11,1,1)))
+@SUM(@@(@COORD(1, @COUNT(A1..IV1) - 12, 1, 1) & "..IV1")
 ```
 
 This uses `@COUNT` to find out how many columns are occupied, then `@COORD` to make a start and end cell. If we concatenate those together with `&`, we can use `@@` to turn it into a range for `@SUM`.

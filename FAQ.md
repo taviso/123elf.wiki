@@ -204,7 +204,7 @@ Combining those together, here is the `@SUM` of the last 12 occupied cells in ro
 @SUM(@@(@COORD(1, @COUNT(A1..IV1) - 11, 1, 1) & "..IV1"))
 ```
 
-This uses `@COUNT` to find out how many columns are occupied in the row, then counts 11 columns backwards. Then `@COORD` can translate that into a start and/or end cell.
+This uses `@COUNT` to find the last occupied column in the row, then moves 11 columns backwards. Then `@COORD` can translate that into a start and/or end cell.
 
-If we concatenate that (`&`) with the range operator `..`, `@@` will turn it into a range for `@SUM`.
+If we concatenate (`&`) that with a range operator `..`, `@@` will turn it into a range for `@SUM`.
 

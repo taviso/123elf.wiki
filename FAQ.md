@@ -198,7 +198,7 @@ This is a little tricky in 1-2-3, as there is no `@OFFSET` function.
 
 The solution is to use `@@` and `@COORD`. `@COORD` creates a cell address as a string, and `@@` creates a cell address from a string.
 
-Combining those together, we can make string range. Here is the `@SUM` of the last 12 occupied cells in row `A:A`:
+Combining those together, we can make a string range. Here is the `@SUM` of the last 12 occupied cells in row `A:A`:
 
 ```
 @SUM(@@(@COORD(1,@COUNT(A1..IV1),1,1) & ".." & @COORD(1,@COUNT(A1..IV1)-11,1,1)))

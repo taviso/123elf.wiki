@@ -187,3 +187,24 @@ Here is a surprisingly complicated solution.
 You can replace `@TODAY` with a cell containing a date number, as necessary.
 
 The reason this formula is so complicated is because it needs to handle year rollover in December, otherwise it would be simple.
+
+## Cells and Ranges
+
+#### Q. How can I use range offsets?
+
+Perhaps you want to sum the last n columns of a table without hardcoding the start cell.
+
+This is a little tricky in 1-2-3, as there is no `@OFFSET` function.
+
+The solution is to use `@@` and `@COORD`. `@COORD` creates a cell address as a string, and `@@` creates a cell address from a string.
+
+Combining those together, we can make string range. Here is the `@SUM` of the last 12 occupied cells in row `A`:
+
+```
+@SUM(@@(@COORD(1,@COUNT(A1..IV1),1,1) & ".." & @COORD(1,@COUNT(A1..IV1)-11,1,1)))
+```
+
+This uses `@COUNT` to find out how many columns are occupied, then `@COORD` to make a start and end cell. If we concatenate those together with `&`, we can use `@@` to turn it into a range for `@SUM`.
+
+
+

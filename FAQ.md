@@ -4,63 +4,15 @@ A worksheet can contain up to 256 sheets, and each sheet contains 256 columns an
 
 A label can be up to 512 characters in length, and numbers should be in the range 1e-99 and 9.99e+99.
 
-#### Q. How do you make headings a different color?
-
-There was a common trick among 1-2-3 users to mark a range _Unprotected_ using `/Range Unprot`, which highlights the range. 1-2-3 support more formatting options internally, but most are only visible when printing. This could be improved in future.
-
 #### Q. How do I copy values, not formulas?
 
 Use the `/Range Value` option, instead of `/Copy`.
-
-#### Q. How do I convert labels to values?
-
-Use Format Lines, `/Data Parse Format Create`. See [here](https://github.com/taviso/123elf/wiki/Database#format-lines) for a tutorial.
 
 #### Q. How can I identify the formulas in a large worksheet?
 
 Use map mode, `/Worksheet Window Map Enable`. The worksheet will zoom out and show formulas as `+`, values as `#` and labels as `"`.
 
 Hit <kbd>Enter</kbd> to exit map mode when you're done.
-
-#### Q. How do I import external data, like stock prices?
-
-You can import CSV using `/File Import Numbers`, and even automate this with a [Keystroke Macro](https://github.com/taviso/123elf/wiki/Getting-Started#macros). See [here](https://github.com/taviso/123elf/wiki/Database#importing-data) for more information.
-
-Alternatively, you can write a macro that runs commands and reads the output. I use a macro like this to fetch stock prices (simplified):
-
-```
-{SYSTEM "stocks.sh GOOGL > /tmp/stockprice.txt"}
-{OPEN "/tmp/stockprice.txt", "r"}
-{READLN C1}
-{CLOSE}
-```
-
-`stocks.sh` is just a shell script like this:
-
-```bash
-#!/bin/bash
-
-declare api="https://query1.finance.yahoo.com/v7/finance/quote"
-declare filter=".quoteResponse.result[].regularMarketPrice"
-
-curl -s "${api}?symbols=${1:-^GSPC}" | jq -r "${filter}"
-```
-
-If you want to see a sample worksheet with this setup, I have an example [here](https://lock.cmpxchg8b.com/files/findemo.wk3).
-
-See Also, [AutoExec macros](https://github.com/taviso/123elf/wiki/Getting-Started#autoexec-macros).
-
-#### Q. Can 1-2-3 automatically update data?
-
-Yes! Normally you would bind a macro to <kbd>Alt</kbd>+<kbd>R</kbd> that will refresh any data, but if you want this to happen automatically you need to use the *Signal Macro*.
-
-To use this feature, create a macro that updates the data, then name it `\1` (use `/Range Name Create`).
-
-For example, maybe you want to import fresh data with `/File Import` when it's available, so your macro would look something like `{GOTO}A5~/fin{CE}/path/to/input.csv~`.
-
-That means move to cell `A5` in the current sheet, then use `/File Import Numbers` to import a csv file.
-
-Now your script can use `kill -USR2 $(pidof 123)` to inform 1-2-3 that it should update!
 
 #### Q. Are there any undocumented features?
 
@@ -91,24 +43,6 @@ The file is locked, you or another user has the file open in another terminal.
 If that doesn't work (the other user is still using it) you can save your changes to a different file.
 
 1-2-3 uses advisory locks, see `man 2 flock`. You can use the standard `lslocks` command to see which process holds the lock.
-
-#### Q. How do I convert between bases?
-
-There is no base conversion @function, although we could add one in future.
-
-You have to do it the old-fashioned way!
-
-These can get long, for example, here is a formula to display the value in `A1` as a 32-bit hex integer using `@MID` and `@MOD`.
-
-```
-@MID("0123456789ABCDEF",@MOD(A1/2^28,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^24,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^20,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^16,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^12,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^8,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^4,16),1)&@MID("0123456789ABCDEF",@MOD(A1,16),1)
-```
-
-The inverse formula, converting a 32-bit hex integer into a value, would be something like this.
-
-```
-@FIND(@MID(B1,0,1),"0123456789ABCDEF",0)*2^28+@FIND(@MID(B1,1,1),"0123456789ABCDEF",1)*2^24+@FIND(@MID(B1,2,1),"0123456789ABCDEF",2)*2^20+@FIND(@MID(B1,3,1),"0123456789ABCDEF",3)*2^16+@FIND(@MID(B1,4,1),"0123456789ABCDEF",4)*2^12+@FIND(@MID(B1,5,1),"0123456789ABCDEF",5)*2^8+@FIND(@MID(B1,6,1),"0123456789ABCDEF",6)*2^4+@FIND(@MID(B1,7,1),"0123456789ABCDEF",7)
-```
 
 #### Q. If I enter a non-ASCII character, why do I get a similar-looking but incorrect symbol?
 
@@ -192,19 +126,91 @@ The reason this formula is so complicated is because it needs to handle year rol
 
 #### Q. How can I use range offsets?
 
-It is easy to pick the nth cell in a range using `@INDEX`, and that can be combined with `@COUNT` to pick the last occupied cell in a table.
+Perhaps you want to sum the last n occupied columns of a table.
 
-It is a little trickier to do that for a range as there is no `@OFFSET` function in 1-2-3. For example, perhaps you want to sum the last n columns of a table without hardcoding the start cell.
+There is no `@OFFSET` function in 1-2-3, one solution is using `@COORD` and `@@` instead.
 
-The solution is to use `@@` and `@COORD`. `@COORD` creates a cell address from a number, and `@@` creates a cell address from a string.
-
-Combining those together, here is the `@SUM` of the last 12 occupied cells in row `A:A`:
+To `@SUM` the last 12 occupied cells in `A1..IV1`, you could use this:
 
 ```
 @SUM(@@(@COORD(1, @COUNT(A1..IV1) - 11, 1, 1) & "..IV1"))
 ```
 
-This uses `@COUNT` to find the last occupied column in the row, then moves 11 columns backwards. Then `@COORD` can translate that into a start and/or end cell.
+This uses `@COUNT` to find the last occupied column in the row, then moves 11 columns backwards.
 
-If we concatenate (`&`) that with a range operator `..`, `@@` will turn it into a range for `@SUM`.
+The `@COORD` function can translate that into a start and/or end cell address string, which we can concatenate (`&`) with the range operator `..`.
+
+We need to use `@@` to convert that string into a range before passing it to `@SUM`.
+
+## Formatting
+
+#### Q. How do you make headings a different color?
+
+There was a common trick among 1-2-3 users to mark a range _Unprotected_ using `/Range Unprot`, which highlights the range. 1-2-3 support more formatting options internally, but most are only visible when printing. This could be improved in future.
+
+## Numbers & Math
+
+#### Q. How do I convert between bases?
+
+There is no base conversion @function, although we could add one in future.
+
+You have to do it the old-fashioned way!
+
+These can get long, for example, here is a formula to display the value in `A1` as a 32-bit hex integer using `@MID` and `@MOD`.
+
+```
+@MID("0123456789ABCDEF",@MOD(A1/2^28,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^24,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^20,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^16,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^12,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^8,16),1)&@MID("0123456789ABCDEF",@MOD(A1/2^4,16),1)&@MID("0123456789ABCDEF",@MOD(A1,16),1)
+```
+
+The inverse formula, converting a 32-bit hex integer into a value, would be something like this.
+
+```
+@FIND(@MID(B1,0,1),"0123456789ABCDEF",0)*2^28+@FIND(@MID(B1,1,1),"0123456789ABCDEF",1)*2^24+@FIND(@MID(B1,2,1),"0123456789ABCDEF",2)*2^20+@FIND(@MID(B1,3,1),"0123456789ABCDEF",3)*2^16+@FIND(@MID(B1,4,1),"0123456789ABCDEF",4)*2^12+@FIND(@MID(B1,5,1),"0123456789ABCDEF",5)*2^8+@FIND(@MID(B1,6,1),"0123456789ABCDEF",6)*2^4+@FIND(@MID(B1,7,1),"0123456789ABCDEF",7)
+```
+
+## Import & Export
+
+#### Q. How do I convert labels to values?
+
+Use Format Lines, `/Data Parse Format Create`. See [here](https://github.com/taviso/123elf/wiki/Database#format-lines) for a tutorial.
+
+#### Q. How do I import external data, like stock prices?
+
+You can import CSV using `/File Import Numbers`, and even automate this with a [Keystroke Macro](https://github.com/taviso/123elf/wiki/Getting-Started#macros). See [here](https://github.com/taviso/123elf/wiki/Database#importing-data) for more information.
+
+Alternatively, you can write a macro that runs commands and reads the output. I use a macro like this to fetch stock prices (simplified):
+
+```
+{SYSTEM "stocks.sh GOOGL > /tmp/stockprice.txt"}
+{OPEN "/tmp/stockprice.txt", "r"}
+{READLN C1}
+{CLOSE}
+```
+
+`stocks.sh` is just a shell script like this:
+
+```bash
+#!/bin/bash
+
+declare api="https://query1.finance.yahoo.com/v7/finance/quote"
+declare filter=".quoteResponse.result[].regularMarketPrice"
+
+curl -s "${api}?symbols=${1:-^GSPC}" | jq -r "${filter}"
+```
+
+If you want to see a sample worksheet with this setup, I have an example [here](https://lock.cmpxchg8b.com/files/findemo.wk3).
+
+See Also, [AutoExec macros](https://github.com/taviso/123elf/wiki/Getting-Started#autoexec-macros).
+
+#### Q. Can 1-2-3 automatically update data?
+
+Yes! Normally you would bind a macro to <kbd>Alt</kbd>+<kbd>R</kbd> that will refresh any data, but if you want this to happen automatically you need to use the *Signal Macro*.
+
+To use this feature, create a macro that updates the data, then name it `\1` (use `/Range Name Create`).
+
+For example, maybe you want to import fresh data with `/File Import` when it's available, so your macro would look something like `{GOTO}A5~/fin{CE}/path/to/input.csv~`.
+
+That means move to cell `A5` in the current sheet, then use `/File Import Numbers` to import a csv file.
+
+Now your script can use `kill -USR2 $(pidof 123)` to inform 1-2-3 that it should update!
 

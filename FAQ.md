@@ -115,7 +115,7 @@ Here is a surprisingly complicated solution.
 
 You can replace `@TODAY` with a cell containing a date number, as necessary.
 
-The reason this formula is so complicated is because it needs to handle year rollover in December, otherwise it would be simple.
+The reason this formula is so complicated is because it handles year rollover in December, so that calculations spanning leap years are correct. If you don't need that, it could be simplified.
 
 ## Cells and Ranges
 

@@ -1,3 +1,5 @@
+## General
+
 #### Q. What are the limits of a worksheet in 1-2-3?
 
 A worksheet can contain up to 256 sheets, and each sheet contains 256 columns and 8192 rows. However, if you split your data between multiple worksheets, then you can use "Linked Files", which allows you to use the data from one worksheet in another. There is no upper limit to the number of linked files you can use.
@@ -10,39 +12,11 @@ Use the `/Range Value` option, instead of `/Copy`.
 
 #### Q. How can I identify the formulas in a large worksheet?
 
-Use map mode, `/Worksheet Window Map Enable`. The worksheet will zoom out and show formulas as `+`, values as `#` and labels as `"`.
+Use map mode, `/Worksheet Window Map Enable`.
+
+The worksheet will zoom out and show formulas as `+`, values as `#` and labels as `"`.
 
 Hit <kbd>Enter</kbd> to exit map mode when you're done.
-
-#### Q. Are there any undocumented features?
-
-Yes, if you send 1-2-3 a `SIGUSR1` it will create a screenshot in the current working directory. This was never documented, and probably for internal testing.
-
-There are undocumented @functions `@ISAAF()` and `@ISAPP()` but they don't do anything on UNIX.
-
-#### Q. What terminal size can I use?
-
-The original 1-2-3 UNIX release refused to start if your `$LINES` exceeded 90, and would crash if your terminal had more than 256 `$COLUMNS`.
-
-This has been fixed in the Linux port, which has no hardcoded limits on terminal size.
-
-#### Q. Can I use this port on Windows?
-
-Yes, it works perfectly under [WSL2](https://docs.microsoft.com/en-us/windows/wsl/) on Windows 10 and higher.
-
-#### Q. Can I use this port on FreeBSD/OpenBSD/NetBSD?
-
-Yes, a port is underway (see [#86](https://github.com/taviso/123elf/pull/86)).
-
-#### Q. What does "Retrieve the file without a reservation" mean?
-
-The file is locked, you or another user has the file open in another terminal.
-
-1-2-3 is asking if you would like to open the file anyway, in read-only mode. If you do open the file read-only, but decide you want to make changes, you can try to retrieve a reservation (i.e. a lock) from the `/File Admin Reservation` menu.
-
-If that doesn't work (the other user is still using it) you can save your changes to a different file.
-
-1-2-3 uses advisory locks, see `man 2 flock`. You can use the standard `lslocks` command to see which process holds the lock.
 
 #### Q. If I enter a non-ASCII character, why do I get a similar-looking but incorrect symbol?
 
@@ -59,12 +33,33 @@ Until that work is finished, sometimes characters are transliterated (i.e. a sim
 There are various settings that could cause this, try these:
 
 - There might be an empty window, try `/Worksheet Window Clear`.
-- Do you have Titles obscuring data? Try `/Worksheet Titles Clear`
 - Do you have any hidden columns? Try `/Worksheet Column Display`, hidden columns will be temporarily visible with an `*`.
 - Are there hidden worksheets? Try `/Worksheet Hide Disable`.
 - Cell contents can be hidden with `/Range Format Hidden`, move the cell pointer to the cell and the contents will be displayed in the control panel at the top.
 
 If you still can't solve the mystery, please open an issue.
+
+## Operating System
+
+#### Q. Can I use this port on Windows?
+
+Yes, it works perfectly under [WSL2](https://docs.microsoft.com/en-us/windows/wsl/) on Windows 10 and higher.
+
+#### Q. Can I use this port on FreeBSD/OpenBSD/NetBSD?
+
+Yes, a port is underway (see [#86](https://github.com/taviso/123elf/pull/86)).
+
+## Files
+
+#### Q. What does "Retrieve the file without a reservation" mean?
+
+The file is locked, you or another user has the file open in another terminal.
+
+1-2-3 is asking if you would like to open the file anyway, in read-only mode. If you do open the file read-only, but decide you want to make changes, you can try to retrieve a reservation (i.e. a lock) from the `/File Admin Reservation` menu.
+
+If that doesn't work (the other user is still using it) you can save your changes to a different file.
+
+1-2-3 uses advisory locks, see `man 2 flock`. You can use the standard `lslocks` command to see which process holds the lock.
 
 #### Q. I forgot the password for a sealed file, how do I recover it?
 
@@ -214,3 +209,16 @@ That means move to cell `A5` in the current sheet, then use `/File Import Number
 
 Now your script can use `kill -USR2 $(pidof 123)` to inform 1-2-3 that it should update!
 
+## Miscellaneous
+
+#### Q. Are there any undocumented features?
+
+Yes, if you send 1-2-3 a `SIGUSR1` it will create a screenshot in the current working directory. This was never documented, and probably for internal testing.
+
+There are undocumented @functions `@ISAAF()` and `@ISAPP()` but they don't do anything on UNIX.
+
+#### Q. What terminal size can I use?
+
+The original 1-2-3 UNIX release refused to start if your `$LINES` exceeded 90, and would crash if your terminal had more than 256 `$COLUMNS`.
+
+This has been fixed in the Linux port, which has no hardcoded limits on terminal size.

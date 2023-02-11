@@ -85,6 +85,14 @@ This is so that you can specify actions on error, for example if `{OPEN}` fails.
 
 No, you can use `{GOTO}A:A1~` instead.
 
+#### Q. How do I use `/Graph Name` in a macro?
+
+If you use `/Graph Name Use ...` then the graph will be displayed, which pauses your macro.
+
+This might not be what you wanted if you were trying to update data ranges.
+
+The solution is to use `{GRAPHON GRAPHNAME,nodisplay}` instead, which sets the graph as current but doesn't display it.
+
 ## Time & Date
 
 #### Q. How can I calculate the day of the week from a date number?

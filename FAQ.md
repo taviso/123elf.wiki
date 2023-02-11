@@ -87,11 +87,11 @@ No, you can use `{GOTO}A:A1~` instead.
 
 #### Q. How do I use `/Graph Name` in a macro?
 
-If you use `/Graph Name Use ...` then the graph will be displayed, which pauses your macro.
+If you select `/Graph Name Use ...` then the graph will be displayed, which pauses your macro.
 
 This might not be what you wanted if you were trying to update data ranges.
 
-The solution is to use `{GRAPHON GRAPHNAME,nodisplay}` instead, which sets the graph as current but doesn't display it.
+The solution is to use `{GRAPHON GRAPHNAME,nodisplay}` instead, which sets the graph as current but doesn't automatically display it.
 
 ## Time & Date
 

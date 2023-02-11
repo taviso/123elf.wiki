@@ -74,7 +74,9 @@ $ split -l 8192 import.csv
 ## Criteria
 # Linked Files
 
-Linked files allows you to reference ranges from other worksheets in your formulas.
+Linked files allows you to reference ranges from other worksheets in your formulas, the syntax is simply `<<FILENAME>>RANGE`.
+
+Range can be a cell range like `A:B12..A:C32`, or a named range like `TABLE`.
 
 ## Libraries
 

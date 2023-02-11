@@ -19,3 +19,11 @@ If you're a 123 expert, try [these puzzles](https://archive.org/details/123TESTS
 If you're several levels deep in a menu, returning to `READY` mode can require hitting <kbd>Esc</kbd> quite a few times.
 
 In most cases, you can just hit <kbd>Ctrl</kbd>+<kbd>c</kbd> instead to return to `READY` mode immediately.
+
+##### Formula Notes
+
+You can enter comments to remind yourself how a complicated formula works later with `;`.
+
+```
+@INDEX($A$1..$IV$1,@COUNT($A$1..$IV$1)-1,0); The last occupied cell of A1..IV1
+```

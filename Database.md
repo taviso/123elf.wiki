@@ -73,9 +73,14 @@ $ split -l 8192 import.csv
 # Data Queries
 ## Criteria
 # Linked Files
+
+Linked files allows you to reference ranges from other worksheets in your formulas.
+
 ## Libraries
 
-Here is a selection of useful library files you can use in your worksheets. To use them, simply place them in your default directory (You can specify your default directory with `/Worksheet Global Default Dir`).
+Here is a selection of useful library files you can use in your worksheets. To use them, simply place them in your default director.
+
+You can choose your default directory with `/Worksheet Global Default Dir`.
 
 ### STOCKS
 

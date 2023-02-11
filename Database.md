@@ -78,7 +78,7 @@ Linked files allows you to reference ranges from other worksheets in your formul
 
 ## Libraries
 
-Here is a selection of useful library files you can use in your worksheets. To use them, simply place them in your default director.
+Here is a selection of useful library files you can use in your worksheets. To use them, simply place them in your default directory.
 
 You can choose your default directory with `/Worksheet Global Default Dir`.
 

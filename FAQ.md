@@ -111,19 +111,21 @@ Therefore, you can use the formula `(unixtime / 86400)+@DATE(1970, 1, 1)`.
 
 You can display this as a time or date using the `/Range Format Date` menu.
 
-#### Q. How do I find the number of days in this/last/next month?
+#### Q. How do I find the number of days in a month?
 
-You can subtract the first day of next month from the first day of this month.
-
-Here is a surprisingly complicated solution.
+This neat solution appeared in the January 1990 edition of Lotus Magazine:
 
 ```
-@DATE(@YEAR(@TODAY)+(@MONTH(@TODAY)=12),@MOD(@MONTH(@TODAY),12)+1,1)-@DATE(@YEAR(@TODAY),@MONTH(@TODAY),1)
+31 - @CHOOSE(@MONTH(@TODAY),31,0,@CHOOSE(@MOD(@YEAR(@TODAY),4),2,3,3,3),0,1,0,1,0,0,1,0,1,0)
 ```
 
-You can replace `@TODAY` with a cell containing a date number, as necessary.
+You can replace `@TODAY` with a cell reference that contains a date number.
 
-The reason this formula is so complicated is because it handles year rollover in December, so that calculations spanning leap years are correct. If you don't need that, it could be simplified.
+Another solution would be to subtract the first day of next month from the first day of this month.
+
+```
+@DATE(1,3,2023) - @DATE(1,2,2023)
+```
 
 ## Cells and Ranges
 

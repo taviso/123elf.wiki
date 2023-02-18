@@ -124,7 +124,7 @@ You can replace `@TODAY` with a cell reference that contains a date number.
 Another solution would be to subtract the first day of next month from the first day of this month.
 
 ```
-@DATE(1,3,2023) - @DATE(1,2,2023)
+@DATE(2023,3,1) - @DATE(2023,2,1)
 ```
 
 ## Cells and Ranges

@@ -73,6 +73,10 @@ Sealing is not really a security feature, the password is stored in the file in 
 
 You can just run `strings worksheet.wk3`, and it should be visible in the output.
 
+#### Q. How can I reuse my worksheet as a template for a new year or project?
+
+Copy the worksheet, then use `/File Combine Substract`. All the values will be zeroed but formulas will remain intact.
+
 ## Macros
 
 #### Q. How do I use the break function to stop a macro?

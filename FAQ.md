@@ -39,6 +39,12 @@ There are various settings that could cause this, try these:
 
 If you still can't solve the mystery, please open an issue.
 
+#### Q. How do I resolve circular references?
+
+If you see the `CIRC` indicator, you can check `/Worksheet Status` to see the first cell that contains a problematic formula.
+
+You should repeat this process until the `CIRC` indicator goes away.
+
 ## Operating System
 
 #### Q. Can I use this port on Windows?

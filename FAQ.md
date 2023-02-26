@@ -43,7 +43,11 @@ If you still can't solve the mystery, please open an issue.
 
 If you see the `CIRC` indicator, you can check `/Worksheet Status` to see the first cell that contains a problematic formula.
 
-You should repeat this process until the `CIRC` indicator goes away.
+A circular reference is simply a formula that eventually references itself, the simplest example would be if cell A1 contained `+A1*2`.
+
+This isn't a *fatal* error, but it does ***strongly*** suggest you may have made a mistake in your worksheet.
+
+You should examine and fix the formula in the first cell, then repeat this process until the `CIRC` indicator goes away.
 
 ## Operating System
 

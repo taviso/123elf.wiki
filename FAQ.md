@@ -41,13 +41,13 @@ If you still can't solve the mystery, please open an issue.
 
 #### Q. How do I resolve circular references?
 
+A circular reference is simply a formula that eventually references itself, the simplest example would be if cell `A1` contained `+A1*2`.
+
+This isn't a *fatal* error, but it does ***strongly*** suggest you have made a mistake in your worksheet.
+
 If you see the `CIRC` indicator, you can check `/Worksheet Status` to see the first cell that contains a problematic formula.
 
-A circular reference is simply a formula that eventually references itself, the simplest example would be if cell A1 contained `+A1*2`.
-
-This isn't a *fatal* error, but it does ***strongly*** suggest you may have made a mistake in your worksheet.
-
-You should examine and fix the formula in the first cell, then repeat this process until the `CIRC` indicator goes away.
+You should examine the formula in that cell, then repeat this process until the `CIRC` indicator goes away.
 
 ## Operating System
 

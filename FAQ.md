@@ -41,7 +41,7 @@ If you still can't solve the mystery, please open an issue.
 
 #### Q. How do I resolve circular references?
 
-A circular reference is simply a formula that eventually references itself, the simplest example would be if cell `A1` contained `+A1*2`.
+A circular reference is simply a formula that eventually references itself. The simplest example would be if cell `A1` contained `+A1*2`.
 
 This isn't a *fatal* error, but it does ***strongly*** suggest you have made a mistake in your worksheet.
 

@@ -33,9 +33,9 @@ Until that work is finished, sometimes characters are transliterated (i.e. a sim
 There are various settings that could cause this, try these:
 
 - There might be an empty window, try `/Worksheet Window Clear`.
-- Do you have any hidden columns? Try `/Worksheet Column Display`, hidden columns will be temporarily visible with an `*`.
+- Do you have any hidden columns? Try `/Worksheet Column Display`.
 - Are there hidden worksheets? Try `/Worksheet Hide Disable`.
-- Cell contents can be hidden with `/Range Format Hidden`, move the cell pointer to the cell and the contents will be displayed in the control panel at the top.
+- Cell contents can be hidden with `/Range Format Hidden`.
 
 If you still can't solve the mystery, please open an issue.
 

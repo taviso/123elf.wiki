@@ -47,7 +47,7 @@ This isn't a *fatal* error, but it does ***strongly*** suggest you have made a m
 
 If you see the `CIRC` indicator, you can check `/Worksheet Status` to see the first cell that contains a problematic formula.
 
-You should examine the formula in that cell, then repeat this process until the `CIRC` indicator goes away.
+You should examine and correct the formula in that cell, then repeat this process until the `CIRC` indicator goes away.
 
 ## Operating System
 

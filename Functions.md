@@ -14,7 +14,7 @@ This page contains notes on emulating some of the functions you may be missing.
 
 The geometric mean is the nth root of the product of n numbers.
 
-There is no way to calculate the product of a range in 1-2-3, so it must be calculated manually, see [[@PRODUCT|Functions#@Product]]
+There is no way to calculate the product of a range in 1-2-3, so it must be calculated manually, see [[@PRODUCT|Functions#product]]
 
 Given the product, the geometric mean is simply `+PRODUCT^(1/@COUNT(A1..IV1))`.
 

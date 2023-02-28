@@ -20,7 +20,7 @@ Given the product, the geometric mean is simply `+PRODUCT^(1/@COUNT(A1..IV1))`.
 
 #### @OFFSET
 
-One solution is using `@COORD` and `@@` instead.
+There is no `@OFFSET` function in 1-2-3, but you can emulate it with `@COORD` and the indirection function `@@` instead.
 
 For example, to `@SUM` the last 12 occupied cells in `A1..IV1`, you could use this:
 

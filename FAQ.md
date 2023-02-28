@@ -43,7 +43,7 @@ If you still can't solve the mystery, please open an issue.
 
 A circular reference is simply a formula that eventually references itself. The simplest example would be if cell `A1` contained `+A1*2`.
 
-This isn't a *fatal* error, but it does ***strongly*** suggest you have made a mistake in your worksheet if you weren't expecting it.
+This isn't a *fatal* error, but if you weren't expecting this it does ***strongly*** suggest you have made a mistake in your worksheet.
 
 If you see the `CIRC` indicator, you can check `/Worksheet Status` to see the first cell that contains a problematic formula.
 

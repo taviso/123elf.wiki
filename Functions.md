@@ -39,7 +39,7 @@ You can calculate it with a macro, or if you arrange your worksheet like this, t
 | **1** |` 4        `|` 5       `|` 6        `|` 7        `|` 8        `|
 | **2** |` +A1      `|` +B1*A2  `|` +C1*B2   `|` +D1*C2   `|` +E1*D2   `|
 
-Now you can calculate product with `@INDEX(A2..IV2,@COUNT(A2..IV2)-1,0)`.
+The product of `A1..E1` is now available in `E2`.
 
 The row or column containing the product can be hidden with `/Worksheet Column Hide`, if necessary.
 

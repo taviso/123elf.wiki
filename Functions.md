@@ -32,7 +32,7 @@ For example, to `@SUM` the last 12 occupied cells in `A1..IV1`, you could use th
 
 There is no `@PRODUCT` function in 1-2-3, although we may add one in future.
 
-You can calculate it with a macro, or if you arrange your worksheet like this, the formula in `B2` can be copied and extended to calculate a running product.
+If you arrange your worksheet like this, the formula in `B2` can be copied and extended to calculate a running product.
 
 |       | A          | B         | C          | D          | E          |
 | ----- | ---------- | --------- | ---------- | ---------- | ---------- |

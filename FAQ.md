@@ -187,6 +187,18 @@ The inverse formula, converting a 32-bit hex integer into a value, would be some
 @FIND(@MID(B1,0,1),"0123456789ABCDEF",0)*2^28+@FIND(@MID(B1,1,1),"0123456789ABCDEF",1)*2^24+@FIND(@MID(B1,2,1),"0123456789ABCDEF",2)*2^20+@FIND(@MID(B1,3,1),"0123456789ABCDEF",3)*2^16+@FIND(@MID(B1,4,1),"0123456789ABCDEF",4)*2^12+@FIND(@MID(B1,5,1),"0123456789ABCDEF",5)*2^8+@FIND(@MID(B1,6,1),"0123456789ABCDEF",6)*2^4+@FIND(@MID(B1,7,1),"0123456789ABCDEF",7)
 ```
 
+#### Q. Why is my formula displayed as `********`?
+
+If the result of a calculation cannot fit in a column, it is displayed as `********`.
+
+This is so that you don't see a truncated result and accidentally think it is the real value!
+
+You can adjust the width of the column using `/Worksheet Column Set-Width`.
+
+If the result remains as `********` no matter how wide you make the column, then the result exceeded `9.99e99`, the largest value in 1-2-3 can display.
+
+> Note: This means you cannot enter the number [Googol](https://en.wikipedia.org/wiki/Googol) into 1-2-3.
+
 ## Import & Export
 
 #### Q. How do I convert labels to values?

@@ -14,6 +14,8 @@ This page contains notes on emulating some of the functions you may be missing.
 
 The last day of the month n months before or after a specified date.
 
+This can be calculated by subtracting 1 from the first day of the month after the target.
+
 |       | A             | B           |
 | ----- | ------------- | ----------- |
 | **1** |`Start Date:  `|`01-Jan-2011`|
@@ -23,13 +25,13 @@ The last day of the month n months before or after a specified date.
 The formula in `B3` is the following:
 
 ```
-@DATE(@YEAR(B1)+@INT((B2+1)/12)+(@MONTH(B1)+@MOD(B2+1,12)>12)-(@MONTH(B1)+@MOD(B2+1,12)<1),((B2+1<0)
-*12+@MOD(@MONTH(B1)+B2+1,12)),1)-1
+@DATE(@YEAR(B1)+@INT((B2+1)/12)+(@MONTH(B1)+@MOD(B2+1,12)>12)-(@MONTH(B1)+@MOD(B2+1,12)<1),(B2+1<0)*
+12+@MOD(@MONTH(B1)+B2,12)+1,1)-1
 ```
 
 This formula is tricky because it needs to handle leap years and year wrap.
 
-Thanks to @rruhle for the addition, this was originally his formula, but generalized to handle any month offset.
+> Thanks to @rruhle for the addition, this was originally his formula, but generalized to handle any month offset.
 
 #### @GEOMEAN
 

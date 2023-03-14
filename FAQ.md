@@ -195,7 +195,7 @@ This is so that you don't see a truncated result and accidentally think it is th
 
 You can adjust the width of the column using `/Worksheet Column Set-Width`.
 
-If the result remains as `********` no matter how wide you make the column, then the result exceeded `9.99e99`, the largest value in 1-2-3 can display.
+If the result remains as `********` no matter how wide you make the column, then the result exceeded `9.99e99`, the largest value 1-2-3 can display.
 
 > Note: This means you cannot enter the number [Googol](https://en.wikipedia.org/wiki/Googol) into 1-2-3.
 

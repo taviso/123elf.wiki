@@ -19,8 +19,8 @@ This can be calculated by subtracting 1 from the first day of the month after th
 |       | A             | B           |
 | ----- | ------------- | ----------- |
 | **1** |`Start Date:  `|`01-Jan-2011`|
-| **2** |`Month Offset:`|`        -16`|
-| **3** |`Result:      `|`30-Sep-2009`|
+| **2** |`Month Offset:`|`          8`|
+| **3** |`Result:      `|`30-Sep-2011`|
 
 The formula in `B3` is the following:
 

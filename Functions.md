@@ -64,8 +64,6 @@ If you arrange your worksheet like this, the formula in `B2` can be copied and e
 
 The product of `A1..E1` is now available in `E2`.
 
-The row or column containing the product can be hidden with `/Worksheet Column Hide`, if necessary.
-
 #### @WEEKDAY
 
 You can use the formula `@MOD(date, 7)`, which will give a number indicating the day (0 = Sat, 1 = Sun, 2 = Mon, and so on).

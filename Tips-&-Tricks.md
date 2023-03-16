@@ -22,8 +22,16 @@ In most cases, you can just hit <kbd>Ctrl</kbd>+<kbd>c</kbd> instead to return t
 
 ##### Formula Notes
 
-You can enter comments to remind yourself how a complicated formula works later with `;`.
+You can enter comments to remind yourself how a complicated formula works, or where magic values come from. Just use the `;` operator.
 
 ```
 @INDEX($A$1..$IV$1,@COUNT($A$1..$IV$1)-1,0); The last occupied cell of A1..IV1
+```
+
+```
+0.0523; County Sales Tax
+```
+
+```
+0.0213; YoY Inflation Estimate
 ```

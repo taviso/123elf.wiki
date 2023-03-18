@@ -22,13 +22,19 @@ This can be calculated by subtracting 1 from the first day of the month after th
 | **2** |`Month Offset:`|`          8`|
 | **3** |`Result:      `|`30-Sep-2011`|
 
-The formula in `B3` is the following:
+The formula in `B3` is the following, use `/Range Format Date` to display it correctly:
 
 ```
 @DATE(@YEAR(B1)+(@MONTH(B1)+B2)/12,@MOD(@YEAR(B1)*12+@MONTH(B1)+B2,12)+1,1)-1
 ```
 
 This formula is tricky because it needs to handle leap years and year wrap for both positive and negative offsets.
+
+If you don't need to handle negative month offsets, you can use this slightly simpler formula:
+
+```
+@DATE(@YEAR(B1)+(@MONTH(B1)+B2)/12,@MOD(@MONTH(B1)+B2,12)+1,1)-1
+```
 
 > Thanks to @rruhle for the addition, this was originally his formula, but generalized to handle any month offset.
 

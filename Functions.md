@@ -25,8 +25,7 @@ This can be calculated by subtracting 1 from the first day of the month after th
 The formula in `B3` is the following:
 
 ```
-@DATE(@YEAR(B1)+@INT((B2+1)/12)+(@MONTH(B1)+@MOD(B2+1,12)>12)-(@MONTH(B1)+@MOD(B2+1,12)<1),(B2+1<0)*
-12+@MOD(@MONTH(B1)+B2,12)+1,1)-1
+@DATE(@INT((@YEAR(B1)*12+@MONTH(B1)+B2)/12),1+@MOD(@YEAR(B1)*12+@MONTH(B1)+B2,12),1)-1
 ```
 
 This formula is tricky because it needs to handle leap years and year wrap.

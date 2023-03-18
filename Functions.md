@@ -28,7 +28,7 @@ The formula in `B3` is the following, use `/Range Format Date` to display it cor
 @DATE(@YEAR(B1)+(@MONTH(B1)+B2)/12,@MOD(@YEAR(B1)*12+@MONTH(B1)+B2,12)+1,1)-1
 ```
 
-This formula is tricky because it needs to handle leap years and year wrap for both positive and negative offsets.
+This formula is tricky because `EOMONTH` handles both positive and negative offsets that span multiple years.
 
 If you don't need to handle negative month offsets, you can use this slightly simpler formula:
 

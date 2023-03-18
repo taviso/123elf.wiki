@@ -25,10 +25,10 @@ This can be calculated by subtracting 1 from the first day of the month after th
 The formula in `B3` is the following:
 
 ```
-@DATE(@YEAR(B1)+(@MONTH(B1)+B2)/12,1+@MOD(@MONTH(B1)+B2,12),1)-1
+@DATE(@YEAR(B1)+(@MONTH(B1)+B2)/12,@MOD(@MONTH(B1)+B2,12)+1+12*(B2<0),1)-1
 ```
 
-This formula is tricky because it needs to handle leap years and year wrap.
+This formula is tricky because it needs to handle leap years and year wrap for both positive and negative offsets.
 
 > Thanks to @rruhle for the addition, this was originally his formula, but generalized to handle any month offset.
 

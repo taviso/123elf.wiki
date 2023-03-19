@@ -65,7 +65,7 @@ Range `B1..B128`, Start `1`, Step `2` and Stop `128`.
 
 The parameters can be formulas, cell references, dates, or anything else.
 
-#### Dates
+##### Dates
 
 You can enter dates into `/Data Fill` using the format `01-Jan-2023`. For example, if you want a new row for every week, you could enter:
 

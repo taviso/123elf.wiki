@@ -61,9 +61,9 @@ Use `/Data Fill`. For example, consider the worksheet below.
 
 To continue this pattern down the column, select `/Data Fill` and enter the parameters:
 
-Range `B6..B128`, Start `1`, Step `2` and Stop `128`.
+Range `B1..B128`, Start `1`, Step `2` and Stop `128`.
 
-The parameters can be formulas (`B1*2`), contain cell references, dates, or anything else.
+The parameters can be formulas, cell references, dates, or anything else.
 
 #### Dates
 

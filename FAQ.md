@@ -85,6 +85,8 @@ Range `A1..A128`, Start `01-Jan-2022`, Step `1m` and Stop `01-Jan-2023`.
 
 This works for years (`1y`) and quarters too (`1q`).
 
+> Note: `10m` means "ten months", if you are trying to increment time periods by minutes, use `10min`.
+
 ## Operating System
 
 #### Q. Can I use this port on Windows?

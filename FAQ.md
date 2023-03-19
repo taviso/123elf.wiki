@@ -49,6 +49,40 @@ This isn't a *fatal* error, but if you weren't expecting to see this it does ***
 
 You should examine and correct the formula in that cell, then repeat this process until the `CIRC` indicator goes away.
 
+#### Q. How do I extend a numeric pattern?
+
+Use `/Data Fill`. For example, consider the worksheet below.
+
+|       | A         | B         |
+| ----- | --------- | --------- |
+| **1** |`         `|` 1       `|
+| **2** |`         `|` 3       `|
+| **3** |`         `|` 5       `|
+
+To continue this pattern down the column, select `/Data Fill` and enter the parameters:
+
+Range `B6..B128`, Start `1`, Step `2` and Stop `128`.
+
+The parameters can be formulas, contain cell references, dates, or anything else.
+
+#### Dates
+
+You can enter dates into `/Data Fill` using the format `01-Jan-2023`. For example, if you want a new row for every week, you could enter:
+
+Range `A1..A128`, Start `01-Jan-2023`, Step `7` and Stop `01-Jan-2024`.
+
+This wouldn't work for months, because they contain an irregular number of days. There is a shortcut to solve that, enter the step as `1m`
+
+Range `A1..A128`, Start `01-Jan-2022`, Step `1m` and Stop `01-Jan-2023`.
+
+|       | A           |
+| ----- | ----------- |
+| **1** |`01-Jan-2022`|
+| **2** |`01-Feb-2022`|
+| **3** |`01-Mar-2022`|
+| **4** |`01-Apr-2022`|
+| **5** |`01-May-2022`|
+
 ## Operating System
 
 #### Q. Can I use this port on Windows?

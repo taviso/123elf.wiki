@@ -63,7 +63,7 @@ To continue this pattern down the column, select `/Data Fill` and enter the para
 
 Range `B6..B128`, Start `1`, Step `2` and Stop `128`.
 
-The parameters can be formulas, contain cell references, dates, or anything else.
+The parameters can be formulas (`B1*2`), contain cell references, dates, or anything else.
 
 #### Dates
 
@@ -82,6 +82,8 @@ Range `A1..A128`, Start `01-Jan-2022`, Step `1m` and Stop `01-Jan-2023`.
 | **3** |`01-Mar-2022`|
 | **4** |`01-Apr-2022`|
 | **5** |`01-May-2022`|
+
+This works for years (`1y`) and quarters too (`1q`).
 
 ## Operating System
 

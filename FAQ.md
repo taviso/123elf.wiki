@@ -61,6 +61,8 @@ For example, if you want a new row for every week, you could enter:
 
 - Range `A1..A128`, Start `01-Jan-2023`, Stop `01-Jan-2024`, Step `7`
 
+> Note: Remember to use `/Range Format Date`, otherwise you will just see a date serial number.
+
 If you want each row to be a month, enter the step as `1m` instead.
 
 - Range `A1..A128`, Start `01-Jan-2022`, Stop `01-Jan-2023`, Step `1m`.

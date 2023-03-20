@@ -51,29 +51,21 @@ You should examine and correct the formula in that cell, then repeat this proces
 
 #### Q. How do I extend a numeric pattern?
 
-Use `/Data Fill`. For example, consider the worksheet below.
-
-|       | A         | B         |
-| ----- | --------- | --------- |
-| **1** |`         `|` 1       `|
-| **2** |`         `|` 3       `|
-| **3** |`         `|` 5       `|
-
-To continue this pattern down the column, select `/Data Fill` and enter the parameters:
-
-Range `B1..B128`, Start `1`, Step `2` and Stop `128`.
-
-The parameters can be formulas, cell references, dates, or anything else.
+Use `/Data Fill`. The parameters can be values, formulas, cell references or dates.
 
 ##### Dates and `/Data Fill`
 
-You can enter dates into `/Data Fill` using the format `01-Jan-2023`. For example, if you want a new row for every week, you could enter:
+You can enter dates or times into `/Data Fill` using the format `01-Jan-2023`, or `11:42 AM`.
 
-Range `A1..A128`, Start `01-Jan-2023`, Step `7` and Stop `01-Jan-2024`.
+For example, if you want a new row for every week, you could enter:
 
-This wouldn't work for months, because they contain an irregular number of days. There is a shortcut to solve that, enter the step as `1m`
+- Range `A1..A128`, Start `01-Jan-2023`, Stop `01-Jan-2024`, Step `7`
 
-Range `A1..A128`, Start `01-Jan-2022`, Step `1m` and Stop `01-Jan-2023`.
+This wouldn't work for months, because they contain an irregular number of days.
+
+There is a shortcut to solve that, enter the Step as `1m`
+
+- Range `A1..A128`, Start `01-Jan-2022`, Stop `01-Jan-2023`, Step `1m`.
 
 |       | A           |
 | ----- | ----------- |
@@ -83,9 +75,9 @@ Range `A1..A128`, Start `01-Jan-2022`, Step `1m` and Stop `01-Jan-2023`.
 | **4** |`01-Apr-2022`|
 | **5** |`01-May-2022`|
 
-This works for years (`1y`) and quarters too (`1q`).
+This also works for years (`1y`) and quarters (`1q`).
 
-> Note: `10m` means "ten months", if you are trying to increment time periods by minutes, use `10min`.
+> Note: `10m` means "ten months", if you are trying to increment by minutes, use `10min`.
 
 ## Operating System
 

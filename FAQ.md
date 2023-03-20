@@ -61,9 +61,7 @@ For example, if you want a new row for every week, you could enter:
 
 - Range `A1..A128`, Start `01-Jan-2023`, Stop `01-Jan-2024`, Step `7`
 
-This wouldn't work for months, because they contain an irregular number of days.
-
-There is a shortcut to solve that, enter the Step as `1m`
+If you want each row to be a month, enter the step as `1m` instead.
 
 - Range `A1..A128`, Start `01-Jan-2022`, Stop `01-Jan-2023`, Step `1m`.
 

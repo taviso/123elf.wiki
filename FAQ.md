@@ -197,6 +197,12 @@ We need to use `@@` to convert that string into a range before passing it to `@S
 
 There was a common trick among 1-2-3 users to mark a range _Unprotected_ using `/Range Unprot`, which highlights the range. 1-2-3 support more formatting options internally, but most are only visible when printing. This could be improved in future.
 
+#### Q. What is the label prefix `|`?
+
+It's used to embed printer commands or format lines with `/Data Parse Format-Line`.
+
+Some people would use it to create "comment labels", labels that would not be visible when printed.
+
 ## Numbers & Math
 
 #### Q. How do I convert between bases?

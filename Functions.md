@@ -25,15 +25,13 @@ This can be calculated by subtracting 1 from the first day of the month after th
 The formula in `B3` is the following, use `/Range Format Date` to display it correctly:
 
 ```
-@DATE(@YEAR(B1)+(@MONTH(B1)+B2)/12,@MOD(@YEAR(B1)*12+@MONTH(B1)+B2,12)+1,1)-1
-```
-
-This formula is tricky because `EOMONTH` handles both positive and negative offsets that span multiple years.
-
-If you don't need to handle negative month offsets, you can use this slightly simpler formula:
-
-```
 @DATE(@YEAR(B1)+(@MONTH(B1)+B2)/12,@MOD(@MONTH(B1)+B2,12)+1,1)-1
+```
+
+If you also need to handle negative month offsets, this slightly more complicated formula is necessary:
+
+```
+@DATE(@YEAR(B1)+(@MONTH(B1)+B2)/12,@MOD(@YEAR(B1)*12+@MONTH(B1)+B2,12)+1,1)-1
 ```
 
 > Thanks to @rruhle for the addition, this was originally his formula, but generalized to handle any month offset.
@@ -68,6 +66,23 @@ If you arrange your worksheet like this, the formula in `B2` can be copied and e
 | **2** |` +A1      `|` +B1*A2  `|` +C1*B2   `|` +D1*C2   `|` +E1*D2   `|
 
 The product of `A1..E1` is now available in `E2`.
+
+#### @TBILLEQ
+
+You can use the formula:
+
+```
+(365*rate)/(360-(rate*@D360(settlement,maturity)))
+```
+
+|       | A            | B                 |
+| ----- | ------------ | ----------------- |
+| **1** |` Discount:  `|` 9.14%           `|
+| **2** |` Maturity:  `|` @DATE(2008,6,1) `|
+| **3** |` Settlement:`|` @DATE(2008,3,31)`|
+| **4** |` Result:    `|` 9.42%           `|
+
+For example, `(365*9.14%)/(360-(9.14%*D360(@DATE(2008,3,31),@DATE(2008,6,1))))` returns 9.42%.
 
 #### @WEEKDAY
 

@@ -6,7 +6,7 @@ You probably know that you can press <kbd>F3</kbd> while entering a formula to s
 
 ##### Point Mode
 
-Did you know that while in `POINT` mode you can transfer the cursor to each corner using <kbd>.</kbd>? This useful trick lets you easily reshape a range without starting over!
+Did you know that while in `POINT` mode you can transfer the cursor to another corner using <kbd>.</kbd>? This useful trick lets you easily reshape a range without starting over!
 
 ##### Repeating Keys
 

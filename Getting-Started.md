@@ -70,7 +70,7 @@ If you want to lock a row or column in place while moving around, use the `/Work
 
 # Values and Formulas
 
-A value contains numbers, *@functions* and *cell references* and can be used in calculations. You can use the standard arithmetic operators like `+` and `-`. A value will usually start with a number or a function, such as `123` or `@MAX(2, 3)`.
+A value contains numbers, *@functions* and *cell references* and can be used in other calculations. You can also use the standard arithmetic operators like `+` and `-`.
 
 > Tip: If you want to enter a formula that begins with a cell reference, just prefix it with a `+`. For example, `+A1*B2`.
 
@@ -84,7 +84,7 @@ Here is a table of the most common functions, press <kbd>F1</kbd> and select `@F
 | `@AVG`     | Averages the values in list.
 | `@COUNT`   | Counts the number of nonblank cells in list of ranges.
 
-> Tip: Can't remember a formula name? Type the `@`, then press <kbd>F3</kbd> to select from a list!
+> Tip: Can't remember a function name? Type the `@`, then press <kbd>F3</kbd> to select from a list!
 
 ## Cell References
 

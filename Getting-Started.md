@@ -70,7 +70,9 @@ If you want to lock a row or column in place while moving around, use the `/Work
 
 # Values and Formulas
 
-A value usually contains numbers, *@functions* and *cell references* and is used in calculations. You can also use the standard arithmetic operators like `+` and `-`.
+A value usually contains numbers, *@functions* and *cell references* and is used in calculations. You can also use the standard arithmetic operators like `+` and `-`. A value will usually start with a number or a function, such as `123` or `@MAX(2, 3)`.
+
+> Tip: If you want to enter a formula that begins with a cell reference, just prefix it with a `+`. For example, `+A1*B2`.
 
 The primary difference between 1-2-3 formulas and any other spreadsheet you may have used is that functions begin with `@`.
 

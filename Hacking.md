@@ -88,3 +88,12 @@ VMR (I don't know what it stands for, maybe Virtual Memory Range?) is that abstr
 On UNIX this code looks confusing and redundant, just passing around pointers in a weird way, but on DOS this would bank swap in a different memory range.
 
 You don't have to use VMRs in any new code, but you might need to setup the pointers to make sure existing code works.
+
+# Resources
+
+All the strings and help files are stored in resource (.ri) files.
+
+There are some tools to modify them in the [res](https://github.com/taviso/123elf/tree/main/res) directory.
+
+The help files are compressed (see `huffman_decode` in `123.o`), but the binary format is easy to modify.
+

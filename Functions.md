@@ -40,7 +40,7 @@ If you also need to handle negative month offsets, this slightly more complicate
 
 The geometric mean is the nth root of the product of n numbers.
 
-Given the product, the geometric mean is simply `+@PRODUCT(A1..IV1)^(1/@COUNT(A1..IV1))`.
+Therefore, the geometric mean is simply `@PRODUCT(A1..IV1)^(1/@COUNT(A1..IV1))`.
 
 > Note: `@PRODUCT()` was implemented in [ed6f51](https://github.com/taviso/123elf/commit/ed6f51).
 

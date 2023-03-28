@@ -40,9 +40,9 @@ If you also need to handle negative month offsets, this slightly more complicate
 
 The geometric mean is the nth root of the product of n numbers.
 
-There is no way to calculate the product of a range in 1-2-3, so it must be calculated manually, see [[@PRODUCT|Functions#product]]
+Given the product, the geometric mean is simply `+@PRODUCT(A1..IV1)^(1/@COUNT(A1..IV1))`.
 
-Given the product, the geometric mean is simply `+PRODUCT^(1/@COUNT(A1..IV1))`.
+> Note: `@PRODUCT()` was implemented in [ed6f51](https://github.com/taviso/123elf/commit/ed6f51).
 
 #### @OFFSET
 
@@ -56,7 +56,10 @@ For example, to `@SUM` the last 12 occupied cells in `A1..IV1`, you could use th
 
 #### @PRODUCT
 
-There is no `@PRODUCT` function in 1-2-3, although we may add one in future.
+~~There is no `@PRODUCT` function in 1-2-3, although we may add one in future.~~
+
+> `@PRODUCT()` was implemented in [ed6f51](https://github.com/taviso/123elf/commit/ed6f51).
+> The following information is kept here for users of older versions.
 
 If you arrange your worksheet like this, the formula in `B2` can be copied and extended to calculate a running product.
 
@@ -85,6 +88,8 @@ You can use the formula:
 For example, `(365*9.14%)/(360-(9.14%*D360(@DATE(2008,3,31),@DATE(2008,6,1))))` returns 9.42%.
 
 #### @WEEKDAY
+
+> Note: `@WEEKDAY()`  was implemented in [c5d0e55](https://github.com/taviso/123elf/commit/c5d0e55)
 
 You can use the formula `@MOD(date, 7)`, which will give a number indicating the day (0 = Sat, 1 = Sun, 2 = Mon, and so on).
 

@@ -191,6 +191,12 @@ The `@COORD` function can translate that into a start and/or end cell address st
 
 We need to use `@@` to convert that string into a range before passing it to `@SUM`.
 
+## Functions
+
+#### Q. Can I pass more than 48 options to `@CHOOSE()`?
+
+There is a limit of 48 parameters to most functions. You should reorganize your worksheet to use `@HLOOKUP()` instead, which has no such limit.
+
 ## Formatting
 
 #### Q. How do you make headings a different color?

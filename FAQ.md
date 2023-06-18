@@ -191,6 +191,14 @@ The `@COORD` function can translate that into a start and/or end cell address st
 
 We need to use `@@` to convert that string into a range before passing it to `@SUM`.
 
+#### Q. Why am I getting the error `Cannot Move or Copy data beyond worksheet boundaries`?
+
+The most common cause for this is that you tried to use `/Worksheet Insert`, but the worksheet is full.
+
+The confusion is because "full" doesn't necessarily mean the cells are occupied, just that they have had an attribute assigned. For example, perhaps you set a format for the entire column or row. If that's the case, try resetting the format for some cells you aren't using with `/Range Format Reset`.
+
+If you press <kbd>End</kbd><kbd>Home</kbd> 123 will jump to the furthest "occupied" cell. If this is far away from where your work area, then you can try resetting some cells in the area to make more room.
+
 ## Functions
 
 #### Q. Can I pass more than 48 options to `@CHOOSE()`?

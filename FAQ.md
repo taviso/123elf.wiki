@@ -295,6 +295,12 @@ That means move to cell `A5` in the current sheet, then use `/File Import Number
 
 Now your script can use `kill -USR2 $(pidof 123)` to inform 1-2-3 that it should update!
 
+## Graphs
+
+#### Q. My x-axis labels are packed so tightly that I can't read them?
+
+Try adjusting `/Graph Options Scale Skip` until it looks neater.
+
 ## Miscellaneous
 
 #### Q. Are there any undocumented features?

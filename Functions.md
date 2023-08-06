@@ -70,6 +70,14 @@ If you arrange your worksheet like this, the formula in `B2` can be copied and e
 
 The product of `A1..E1` is now available in `E2`.
 
+#### @RANDBETWEEN
+
+You can use the formula:
+
+```
+@ROUND(low+@RAND*(high-low),0)
+```
+
 #### @TBILLEQ
 
 You can use the formula:

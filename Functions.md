@@ -75,7 +75,7 @@ The product of `A1..E1` is now available in `E2`.
 You can use the formula:
 
 ```
-@ROUND(low+@RAND*(high-low),0)
+@INT(@RAND*(high-low+1)) + low
 ```
 
 #### @TBILLEQ

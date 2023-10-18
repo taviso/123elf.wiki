@@ -28,7 +28,7 @@ You can enter comments to remind yourself how a complicated formula works, or wh
 
 ##### Expert Puzzles
 
-If you're a 123 expert, try [these puzzles](https://archive.org/details/123TESTS_ZIP).
+If you're a 123 expert, try [these puzzles](https://archive.org/details/123TESTS_ZIP), or [this](https://lock.cmpxchg8b.com/doom.html) adventure game!
 
 ##### Escaping Menus
 

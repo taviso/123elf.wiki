@@ -259,6 +259,8 @@ Use Format Lines, `/Data Parse Format Create`. See [here](https://github.com/tav
 
 You can import CSV using `/File Import Numbers`, and even automate this with a [Keystroke Macro](https://github.com/taviso/123elf/wiki/Getting-Started#macros). See [here](https://github.com/taviso/123elf/wiki/Database#importing-data) for more information.
 
+> Note: As of [5660440f](https://github.com/taviso/123elf/commit/5660440f0e6b7c738c015d80ca6efa92bb2fde13), there is an `@SYSTEM()` function to run external commands.
+
 Alternatively, you can write a macro that runs commands and reads the output. I use a macro like this to fetch stock prices (simplified):
 
 ```

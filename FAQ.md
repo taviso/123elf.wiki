@@ -89,6 +89,12 @@ Yes, it works perfectly under [WSL2](https://docs.microsoft.com/en-us/windows/ws
 
 Yes, a port is underway (see [#86](https://github.com/taviso/123elf/pull/86)).
 
+#### Q. I get an error saying `please run setup123` or `veuillez lancer setup123`?
+
+Please check the permissions or existence of `/usr/share/lotus/etc/l123set.cf`, if it is missing or inaccessible you need to create your own.
+
+It is simply a plain-text configuration file, you usually do not have to adjust the defaults.
+
 ## Files
 
 #### Q. What does "Retrieve the file without a reservation" mean?

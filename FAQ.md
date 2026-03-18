@@ -177,6 +177,16 @@ Another solution would be to subtract the first day of next month from the first
 @DATE(2023,3,1) - @DATE(2023,2,1)
 ```
 
+#### Q. How do I find the season or quarter from a date?
+
+The quarter is simply `@INT(@MONTH(@TODAY)/4)+1`, the season is a little trickier as Winter wraps around the end of the year.
+
+If you don't need day precision, this neat solution might work:
+
+```
+@CHOOSE(@MOD(@MONTH(@TODAY)/3,4),"Winter","Spring","Summer","Autumn")
+```
+
 ## Cells and Ranges
 
 #### Q. How can I use range offsets?
